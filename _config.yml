@@ -15,4 +15,6 @@ exclude:
   - pG/tests/
   - pH/scripts/
   - pH/tests/
+  - pI/scripts/
+  - pI/tests/
 # NEWPROBLEM
