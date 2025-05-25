@@ -1,10 +1,10 @@
 # 寶石礦坑
 
-<!-- \begin{figure}[h]
+\begin{figure}[h]
 \centering
-\includegraphics[width=2in]{TODO.jpg}
-\caption{TODO: 圖片說明}
-\end{figure} -->
+\includegraphics[width=2in]{pA_picture.jpg}
+\caption{TODO: 圖文不符}
+\end{figure}
 
 
 從前，有個叫做wonderhoi的地科大師。他憑藉豐富的地科知識以及累積的經驗，發現過許多寶石礦坑，讓他成為億萬富翁。有一天，他在台南一中發現了一個紅寶石礦坑跟一個藍寶石礦坑。他發現這兩個礦坑的範圍投影到地表都是凸多邊形，簡單來說，從多邊形的內部、邊、或是頂點向下挖，肯定會挖到相對應的寶石。
