@@ -2,7 +2,7 @@
 
 \begin{figure}[h]
 \centering
-\includegraphics[width=5in]{bd9e3c585a931d0dd23d73d12e8c896f.jpg}
+\includegraphics[width=5in]{three_days_later.jpg}
 \caption{TODO: 圖片說明}
 \end{figure}
 
