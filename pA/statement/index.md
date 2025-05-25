@@ -30,17 +30,7 @@
  - $-10^9 \leq x_i, y_i \leq 10^9$
 
 ## 子任務
-\subtasks
-\begin{center}
-  \begin{tabular}{ | c | c | c | c | } \hline
-    \bf{子任務} &
-    \bf{條件限制} &
-    \bf{分數} &
-    \bf{附加限制} \\ \hline
-    $1$ & $m, n=3$ & $$ & - \\ \hline
-    $2$ & 題目範圍限制 & $$ & 須通過子任務1 \\ \hline
-  \end{tabular}
-\end{center}
+
 \clearpage
 
 ## 範例輸入
