@@ -1,10 +1,10 @@
-# TODO: 向左走向右走
+# 向左走向右走
 
-<!-- \begin{figure}[h]
+\begin{figure}[h]
 \centering
-\includegraphics[width=2in]{TODO.jpg}
-\caption{TODO: 圖片說明}
-\end{figure} -->
+\includegraphics[width=2in]{pC_picture.jpg}
+\caption{}
+\end{figure}
 
 Paul創造了一種有趣的遊戲。首先，會有一張類似上面的圖，可以看到，每個長方形的下面都會有兩個更小的長方形(最後一列除外)。Paul會告訴你這次的遊戲共有幾行，以及最後一列的每個長方形所代表的字串。
 
@@ -13,13 +13,16 @@ Paul創造了一種有趣的遊戲。首先，會有一張類似上面的圖，�
 \clearpage
 
 ## 輸入
-TODO: 輸入說明
+第一行有兩個整數 $n, q$ 以空格分開， $n$ 代表遊戲圖形有 $n+1$ 層，或是說等一下遊戲時要走 $n$ 步，而 $q$ 代表有 $q$ 比詢問
+接著有 $2^n$ 行，每行會有一個字串，依序為遊戲圖表最後一列，由左到右每一格所代表的字串
+最後有 $q$ 行，每行有連續的 $n$ 個0或1的字元。第 $i$ $(1 \leq i \leq n)$個字元代表第 $i$ 次到底要向哪裡走，0代表向左而1代表向右。
 
 ## 輸出
-TODO: 輸出說明
+輸出 $q$ 行，每行有一個字串代表其相對應的答案
 
 ## 輸入限制
- - TODO: 輸入限制
+ - $1 \leq n \leq 20$
+ - 字串只包含大小寫字母，長度 $\leq 10$
 
 ## 子任務
 \subtasks
