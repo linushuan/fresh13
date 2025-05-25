@@ -1,10 +1,10 @@
-# TODO: 題目名稱
+# 三天三夜
 
-<!-- \begin{figure}[h]
+\begin{figure}[h]
 \centering
-\includegraphics[width=2in]{TODO.jpg}
+\includegraphics[width=2in]{bd9e3c585a931d0dd23d73d12e8c896f.jpg}
 \caption{TODO: 圖片說明}
-\end{figure} -->
+\end{figure}
 
 TODO: 題目敘述
 
