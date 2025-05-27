@@ -2,7 +2,23 @@
 	"sol.cpp": {
 		"verdict": "model_solution"
 	},
-	"brute.cpp": {
-		"verdict": "incorrect"
+	"brute-1.cpp": {
+		"verdict": "incorrect",
+		"except": {
+			"nqsmall": "correct"
+		}
+	},
+	"brute-2.cpp": {
+		"verdict": "incorrect",
+		"except": {
+			"nqsmall": "correct",
+			"nsmall": "correct"
+		}
+	},
+	"brute-3.cpp": {
+		"verdict": "incorrect",
+		"except": {
+			"qeq1": "correct"
+		}
 	}
 }

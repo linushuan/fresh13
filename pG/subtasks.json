@@ -9,8 +9,26 @@
             "text": "範例輸入輸出",
             "validators": []
         },
-        "full": {
+        "nqsmall": {
             "index": 1,
+            "score": 0,
+            "text": "$1 \\le N, Q \\le 200$",
+            "validators": []
+        },
+        "nsmall": {
+            "index": 2,
+            "score": 0,
+            "text": "$1 \\le N \\le 200$",
+            "validators": []
+        },
+        "qeq1": {
+            "index": 3,
+            "score": 0,
+            "text": "$Q = 1$",
+            "validators": []
+        },
+        "full": {
+            "index": 4,
             "score": 100,
             "text": "無額外限制",
             "validators": []
