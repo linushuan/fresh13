@@ -9,8 +9,26 @@
             "text": "範例輸入輸出",
             "validators": []
         },
-        "full": {
+        "qeq1": {
             "index": 1,
+            "score": 0,
+            "text": "$q = 1$",
+            "validators": []
+        },
+        "keq1": {
+            "index": 2,
+            "score": 0,
+            "text": "$k = 1$",
+            "validators": []
+        },
+        "lr103": {
+            "index": 3,
+            "score": 0,
+            "text": "$1 \\le l \\le r \\le 10^3$",
+            "validators": []
+        },
+        "full": {
+            "index": 4,
             "score": 100,
             "text": "無額外限制",
             "validators": []
