@@ -21,17 +21,17 @@ void solve()
                 dis[j][k]=min(dis[j][k],dis[j][node]+dis[node][k]);
             }
         }
-        int mi=1e18;
+        int sum=0;
         for(int j=1;j<=n;j++){
             if(vis[j]){
                 for(int k=1;k<=n;k++){
                     if(vis[k]){
-                        mi=min(mi,dis[j][k]);
+                        sum+=dis[j][k];
                     }
                 }
             }
         }
-        ans.push_back(mi);
+        ans.push_back(sum);
     }
     reverse(ans.begin(),ans.end());
     for(auto t:ans) cout<<t<<' ';
