@@ -9,8 +9,20 @@
             "text": "範例輸入輸出",
             "validators": []
         },
-        "full": {
+        "n3": {
             "index": 1,
+            "score": 0,
+            "text": "$n \\le 100$",
+            "validators": []
+        },
+        "n2": {
+            "index": 2,
+            "score": 0,
+            "text": "$n \\le 2000$",
+            "validators": []
+        },
+        "full": {
+            "index": 3,
             "score": 100,
             "text": "無額外限制",
             "validators": []
