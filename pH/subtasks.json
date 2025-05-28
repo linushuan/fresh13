@@ -24,11 +24,17 @@
         "brute3": {
             "index": 3,
             "score": 0,
+            "text": "Blame 不會有心意轉變的想法",
+            "validators": []
+        },
+        "brute4": {
+            "index": 4,
+            "score": 0,
             "text": "$1 \\le N, Q \\le 5 \\cdot 10^4$",
             "validators": []
         },
         "full": {
-            "index": 4,
+            "index": 5,
             "score": 100,
             "text": "無額外限制",
             "validators": []
