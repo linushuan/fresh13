@@ -9,8 +9,26 @@
             "text": "範例輸入輸出",
             "validators": []
         },
-        "full": {
+        "brute1": {
             "index": 1,
+            "score": 0,
+            "text": "$1 \\le N \\le 2000, 1 \\le Q \\le 2000$",
+            "validators": []
+        },
+        "brute2": {
+            "index": 2,
+            "score": 0,
+            "text": "$Q = 1$",
+            "validators": []
+        },
+        "brute3": {
+            "index": 3,
+            "score": 0,
+            "text": "$1 \\le N, Q \\le 5 \\cdot 10^4$",
+            "validators": []
+        },
+        "full": {
+            "index": 4,
             "score": 100,
             "text": "無額外限制",
             "validators": []
