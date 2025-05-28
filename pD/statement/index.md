@@ -1,4 +1,4 @@
-# TODO: 題目名稱
+# 寶箱怪阿祖北京烤鴨
 
 <!-- \begin{figure}[h]
 \centering
@@ -29,11 +29,11 @@ $x_1,x_2,...,x_Q$
 對每筆詢問回答最大能量和
 
 ## 輸入限制
-$1 \le N, Q \le 10^5$\
-$1 \le l_i \le r_i \le 10^9$\
-$1 \le x_i \le 10^9$\
-$\vert W_i \vert \le 10^9$\
-$1 \le K \le N$
+- $1 \le N, Q \le 10^5$\
+- $1 \le l_i \le r_i \le 10^9$\
+- $1 \le x_i \le 10^9$\
+- $\vert W_i \vert \le 10^9$\
+- $1 \le K \le N$
 
 ## 子任務
 \subtasks
