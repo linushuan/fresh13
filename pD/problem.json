@@ -4,7 +4,7 @@
 	"name": "Fresh13_Treasure_chest",
 	"title": "寶箱怪阿祖北京烤鴨",
 	"memory_limit": 512,
-	"time_limit": 5.0,
+	"time_limit": 3.0,
 	"type": "Batch",
 	"description": "",
 	"tps_web_url": "",
