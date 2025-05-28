@@ -9,8 +9,26 @@
             "text": "範例輸入輸出",
             "validators": []
         },
-        "full": {
+        "aeq": {
             "index": 1,
+            "score": 0,
+            "text": "$a_{ij}=1$",
+            "validators": []
+        },
+        "n4log": {
+            "index": 2,
+            "score": 0,
+            "text": "$n \\le 50$",
+            "validators": []
+        },
+        "n4": {
+            "index": 3,
+            "score": 0,
+            "text": "$n \\le 100$",
+            "validators": []
+        },
+        "full": {
+            "index": 4,
             "score": 100,
             "text": "無額外限制",
             "validators": []
