@@ -2,10 +2,10 @@
 manual sample-01.in
 manual sample-02.in
 
-@subtask nqsamll
+@subtask nqsmall
 manual manual-01.in
 
-@subtask nsamll
+@subtask nsmall
 manual manual-01.in
 
 @subtask full
