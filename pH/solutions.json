@@ -2,7 +2,10 @@
 	"correct.cpp": {
 		"verdict": "model_solution"
 	},
-	"brute.cpp": {
+	"brute1.cpp": {
+		"verdict": "time_limit"
+	},
+	"brute2.cpp": {
 		"verdict": "time_limit"
 	}
 }
