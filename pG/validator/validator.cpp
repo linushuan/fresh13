@@ -20,7 +20,7 @@ int main(int argc, char* argv[]) {
 	}
 	for(int i = 1; i <= n; i++) ensure(in[i]);
 	for(int i = 0; i < n; i++) {
-		inf.readInt(1, MAXW);
+		inf.readLong(1LL, MAXW, "w");
 		if(i != n-1) inf.readSpace();
 	}
 	inf.readEoln();
