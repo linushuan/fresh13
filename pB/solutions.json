@@ -1,5 +1,23 @@
 {
-	"correct.cpp": {
+	"sol.cpp": {
 		"verdict": "model_solution"
+	},
+	"wa1.cpp": {
+		"verdict": "incorrect",
+		"except": {
+			"sneq": "correct"
+		}
+	},
+	"brute1.cpp": {
+		"verdict": "time_limit",
+		"except": {
+			"sample": "correct"
+		}
+	},
+	"brute2.cpp": {
+		"verdict": "time_limit",
+		"except": {
+			"sample": "correct"
+		}
 	}
 }

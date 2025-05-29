@@ -40,13 +40,10 @@ signed main() {
 		v[l*2-1].push_back({r*2-1, i});
 	}
 	BIT bit(t.size());
-	vector<vector<pair<int, int> > > tmp(t.size());
-	for(int i = t.size()-2; i >= 1; i--) {
-		tmp[i].push_back({i, Z[i]});
-		for(auto &[a, b] : tmp[i]) {
-			if(i&1) bit.upd(2*a-i, 1);
-			if(i != 1 && a-i+2-(i&1^1) <= b-1 && a-i != k)
-				tmp[i-2+(i&1^1)].push_back({a, b});
+	for(int i = t.size()-2; i >= 1; i-=2) {
+		for(int j = i; j <= min((int)t.size()-1, i+k-1); j++) {
+			if(j-Z[j] < i)
+				bit.upd(j*2-i, 1);
 		}
 		for(auto &[a, b] : v[i]) ans[b] = bit.qry(a);
 	}

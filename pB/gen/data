@@ -1,8 +1,90 @@
-# see https://github.com/ioi-2017/tps/blob/master/docs/README.md#gendata
-# TODO
 @subtask samples
-manual example-1.in
+manual sample-01.in
+manual sample-02.in
+
+@subtask sneq
+gensneq 8zhqeUOP
+gensneq rln5gBEJ
+gensneq hTCcff32
+gensneq dGcgcyGf
+gensneq qWo3shGA
+gensneq EFooIzHR
+gensneq nM5EucZh
+gensneq NusZRjlC
+gensneq qocKtb3L
+gensneq igfEbmoE
+
+@subtask brute1
+genbrute1 qOsF8Qwj
+genbrute1 N8cjxSPF
+genbrute1 wK8tVBLJ
+genbrute1 k3U2oKWh
+genbrute1 wHyLbciq
+genbrute1 F9DA81AD
+genbrute1 d03lVdEX
+genbrute1 gnyIoezV
+genbrute1 2dMVN1xA
+genbrute1 izQFoKJQ
+
+genbrute1-2 Cyg8GNPs
+genbrute1-2 mzVp2JFd
+genbrute1-2 mgj3AC0h
+genbrute1-2 cjGZGXOh
+genbrute1-2 22MTPxuV
+genbrute1-2 3NVsGuIa
+genbrute1-2 HNK9sK48
+genbrute1-2 8xv3Wqna
+genbrute1-2 9pJEFF9A
+genbrute1-2 pEKDZsUO
+
+manual manual-03.in
+
+@subtask brute2
+manual manual-01.in
+manual manual-02.in
+manual manual-03.in
+
+@subtask qeq1
+
+@subtask brute3
 
 @subtask full
-gen	20
-gen	30
+gen AmRPojSv
+gen d6DfEztv
+gen Ko7LSH7n
+gen tCh9CoKk
+gen 5CSAy1CH
+gen XSXGGMGw
+gen lxe5izqy
+gen TN2ro4GM
+gen tVlr8uoH
+gen dbWSkziF
+
+genextrem a
+genextrem b
+genextrem c
+genextrem d
+genextrem e
+genextrem f
+genextrem g
+genextrem h
+genextrem i
+genextrem j
+genextrem k
+genextrem l
+genextrem m
+genextrem n
+genextrem o
+genextrem p
+genextrem q
+genextrem r
+genextrem s
+genextrem t
+genextrem u
+genextrem v
+genextrem w
+genextrem x
+genextrem y
+genextrem z
+
+

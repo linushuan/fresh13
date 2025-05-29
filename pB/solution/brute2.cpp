@@ -1,6 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
-int main() {
+signed main() {
+	ios::sync_with_stdio(false), cin.tie(0);
 	int n, k; cin >> n >> k;
 	string s = "#", t; cin >> t;
 	for(auto &d : t) s += d, s += '#';
@@ -12,7 +13,7 @@ int main() {
 		int ans = 0;
 		for(int i = l; i <= r; i++) {
 			int tmp = 1;
-			while(i-tmp >= l && i+tmp <= r && s[i-tmp] == s[i+tmp])
+			while(tmp+1 <= k && i-tmp >= l && i+tmp <= r && s[i-tmp] == s[i+tmp])
 				tmp++;
 			// cout << tmp << " \n"[i==r];
 			if(i&1) ans += (tmp-1)/2+1;
