@@ -60,7 +60,7 @@ Blame 顯然是聽不懂以上很像廢話的廢話，所以 Blame 經過簡單�
 ## 輸入限制
  - $1 \le N \le 2 \cdot 10^5$
  - $1 \le M \le$ \textcolor{red}{$5$}
- - $\vert a_i, \alpha_{i-j+1}, \beta_{i} \vert \le 10^3 (1 \le i, j \le N)$
+ - $\vert a_i, \alpha_{i-j}, \beta_{i} \vert \le 10^3 (1 \le i, j \le N)$
  - $\vert A, B \vert \le 10^3$
  - $1 \le i \le N$
  - $1 \le l \le r \le N$
