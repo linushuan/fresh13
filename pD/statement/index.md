@@ -53,7 +53,7 @@ $x_1,x_2,...,x_Q$
 \clearpage
 
 ## 範例輸入
-\testfile{sample-01.in}
+\testfile{0-01.in}
 
 ## 範例輸出
 \testfile{0-01.out}
