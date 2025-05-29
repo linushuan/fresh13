@@ -1,16 +1,19 @@
 #include "testlib.h"
-using namespace std;
+#include<bits/stdc++.h>
 
-const int MAXN = 1000;
-
-int main(int argc, char* argv[]) {
-	registerValidation(argc, argv);
-	// about testlib, see https://codeforces.com/blog/entry/18426
-
-	// TODO
-	inf.readInt(1, MAXN, "n");
-	inf.readEoln();
-	inf.readEof();
-
-	return 0;
+int main() 
+{
+    registerValidation();
+    int N = inf.readInt(1, 200000, "N");
+    inf.readEoln();
+    for (int i = 0; i < N; ++i) {
+        inf.readInt(-1000000000, 1000000000, format("a[%d]", i + 1));
+        if (i < N - 1) {
+            inf.readSpace();
+        } 
+        else {
+            inf.readEoln();
+        }
+    }
+    inf.readEof();
 }
