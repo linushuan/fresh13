@@ -1,0 +1,44 @@
+sol.cpp
+solution            compile[WARN]
+0-01                sol[OK]    0.011     check[OK]        1  [Correct]               
+0-02                sol[OK]    0.011     check[OK]        1  [Correct]               
+1-01                sol[OK]    0.011     check[OK]        1  [Correct]               
+2-01                sol[OK]    0.011     check[OK]        1  [Correct]               
+3-01                sol[OK]    0.011     check[OK]        1  [Correct]               
+samples             [2/2 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+nqsmall             [1/1 tests]    [Correct]             [0/0 pts]      [match with expected]             1-01
+nsmall              [1/1 tests]    [Correct]             [0/0 pts]      [match with expected]             2-01
+full                [1/1 tests]    [Correct]             [100/100 pts]  [match with expected]             3-01
+
+Subtask summary
+100/100 pts
+
+Finished.
+
+brute-1.cpp
+solution            compile[FAIL]
+exit-code: 1
+stdout:
+stderr:
+/usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':
+(.text+0x1b): undefined reference to `main'
+collect2: error: ld returned 1 exit status
+
+brute-2.cpp
+solution            compile[FAIL]
+exit-code: 1
+stdout:
+stderr:
+/usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':
+(.text+0x1b): undefined reference to `main'
+collect2: error: ld returned 1 exit status
+
+brute-3.cpp
+solution            compile[FAIL]
+exit-code: 1
+stdout:
+stderr:
+/usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':
+(.text+0x1b): undefined reference to `main'
+collect2: error: ld returned 1 exit status
+
