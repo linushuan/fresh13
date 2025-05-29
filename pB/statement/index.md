@@ -32,6 +32,7 @@ Blame 特別得煩惱......。
 
 ## 輸入限制
  - $1 \le N \le 10^5$
+ - $1 \le K \le 100$
  - $1 \le Q \le 2 \cdot 10^5$
  - $\vert S \vert = N$
  - $S_i \in \{a-z\}$
