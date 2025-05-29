@@ -1,0 +1,6 @@
+# test_name gen_line_number gen_line_content
+0-01	  2	manual sample-01.in
+0-02	  3	manual sample-02.in
+1-01	  6	manual manual-01.in
+2-01	  9	manual manual-01.in
+3-01	 12	manual manual-01.in
