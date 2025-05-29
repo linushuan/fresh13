@@ -2,7 +2,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 const int MAXN = 2e5;
-const int MAXW = 9223372036854775807;
+const long long MAXW = 9223372036854775807;
 const int MAXQ = 2e5;
 int main(int argc, char* argv[]) {
 	registerValidation(argc, argv);
