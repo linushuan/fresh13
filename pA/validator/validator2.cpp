@@ -1,0 +1,20 @@
+#include "testlib.h"
+#include<bits/stdc++.h>
+using namespace std;
+int main(int argc, char* argv[])
+{
+	registerValidation(argc, argv);
+	int m=inf.readInt(3, 50, "m");
+	inf.readSpace();
+	int n=inf.readInt(3, 50, "n");
+	inf.readEoln();
+	for(int i=1;i<=m+n;i++)
+	{
+	    inf.readInt(-1000000000, 1000000000);
+	    inf.readSpace();
+	    inf.readInt(-1000000000, 1000000000);
+	    inf.readEoln();
+	}
+	return 0;
+}
+
