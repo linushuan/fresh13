@@ -1,8 +1,8 @@
 {
 	"contest_name": "第十三屆高一生程式設計排名賽",
 	"problem_label": "A",
-	"name": "Gem_Mine",
-	"title": "TODO: 寶石礦坑",
+	"name": "Fresh13_Gem_Mine",
+	"title": "寶石礦坑",
 	"memory_limit": 512,
 	"time_limit": 1.0,
 	"type": "Batch",
