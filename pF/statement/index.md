@@ -3,7 +3,7 @@
 \begin{figure}[h]
 \centering
 \includegraphics[width=5in]{three_days_later.jpg}
-\caption{}
+\caption{取自海綿寶寶}
 \end{figure}
 
 Paul有一個很困難的數學題目:一個數字 $n$ 可不可以被表示成三個正整數的立方和。為此他已經想了三天三夜，你可以幫他解開題目嗎?
