@@ -3,7 +3,7 @@
 \begin{figure}[h]
 \centering
 \includegraphics[width=5in]{pA_picture.jpg}
-\caption{TODO: 圖文不符}
+\caption{圖文不符}
 \end{figure}
 
 
