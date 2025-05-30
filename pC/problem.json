@@ -1,8 +1,8 @@
 {
 	"contest_name": "第十三屆高一生程式設計排名賽",
 	"problem_label": "C",
-	"name": "TODO:_English_short_name",
-	"title": "TODO: 題目名稱",
+	"name": "Fresh13_Turn_Left_or_Turn_Right",
+	"title": "向左走向右走",
 	"memory_limit": 512,
 	"time_limit": 1.0,
 	"type": "Batch",
