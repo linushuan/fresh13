@@ -34,13 +34,13 @@
             "validators": ["val-qeq1.cpp"]
         },
         "brute3": {
-            "index": 4,
+            "index": 5,
             "score": 0,
             "text": "$1 \\le N \\le 500$",
             "validators": ["val-brute3.cpp"]
         },
         "full": {
-            "index": 5,
+            "index": 6,
             "score": 100,
             "text": "無額外限制",
             "validators": []

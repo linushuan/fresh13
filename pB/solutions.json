@@ -12,7 +12,9 @@
 		"verdict": "time_limit",
 		"except": {
 			"samples": "correct",
-			"brute1": "correct"
+			"brute1": "correct",
+			"brute2": "correct",
+			"qeq1": "correct"
 		}
 	},
 	"brute2.cpp": {
@@ -20,7 +22,8 @@
 		"except": {
 			"samples": "correct",
 			"brute1": "correct",
-			"brute2": "correct"
+			"brute2": "correct",
+			"qeq1": "correct"
 		}
 	}
 }
