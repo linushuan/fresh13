@@ -11,13 +11,16 @@
 	"brute1.cpp": {
 		"verdict": "time_limit",
 		"except": {
-			"sample": "correct"
+			"samples": "correct",
+			"brute1": "correct"
 		}
 	},
 	"brute2.cpp": {
 		"verdict": "time_limit",
 		"except": {
-			"sample": "correct"
+			"samples": "correct",
+			"brute1": "correct",
+			"brute2": "correct"
 		}
 	}
 }

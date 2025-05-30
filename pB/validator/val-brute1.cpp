@@ -10,6 +10,7 @@ int main(int argc, char* argv[]) {
 	inf.readInt(1, 100, "k");
 	inf.readEoln();
 	string s = inf.readString();
+	for(auto &d : s) ensure(islower(d));
 	ensure((int)s.size() == n);
 	int q = inf.readInt(1, MAXQ, "q");
 	inf.readEoln();
