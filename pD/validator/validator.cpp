@@ -17,6 +17,7 @@ int main() {
         inf.readSpace();
         int r = inf.readInt(l, 1000000000, format("r[%d]", i + 1));
         inf.readSpace();
+        ensuref(l<=r);
         int w = inf.readInt(-1000000000, 1000000000, format("w[%d]", i + 1));
         inf.readEoln();
     }
