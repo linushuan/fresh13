@@ -15,7 +15,7 @@ int main() {
             vis.insert(t);
             ensuref((int)vis.size()==1);
             if(i==j) ensuref(t==0);
-            else ensuref(t>=-INF and t<=INF);
+            else ensuref(t==1);
             if (j < N - 1) inf.readSpace();
         }
         inf.readEoln();
