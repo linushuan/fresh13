@@ -8,12 +8,11 @@ int main() {
     const int N = inf.readInt(1, 500, "N");
     ensuref(N>=1 and N<=500);
     inf.readEoln();
-    vector<vector<int>> a(N, vector<int>(N));
     for (int i = 0; i < N; ++i) {
         for (int j = 0; j < N; ++j) {
-            a[i][j] = inf.readInt(-1000000000, 1000000000);
-            if(i==j) ensuref(a[i][j]==0);
-            else ensuref(a[i][j]>=-INF and a[i][j]<=INF);
+            int t = inf.readInt(-1000000000, 1000000000,"t");
+            if(i==j) ensuref(t==0);
+            else ensuref(t>=-INF and t<=INF);
             if (j < N - 1) inf.readSpace();
         }
         inf.readEoln();
