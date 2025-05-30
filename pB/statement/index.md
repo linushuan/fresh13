@@ -1,10 +1,10 @@
 # 我得自升級
 
-<!-- \begin{figure}[h]
+\begin{figure}[h]
 \centering
-\includegraphics[width=2in]{TODO.jpg}
-\caption{TODO: 圖片說明}
-\end{figure} -->
+\includegraphics[width=5in]{photo.jpg}
+\caption{標題如圖}
+\end{figure}
 
 Blame 在周末努力做著社課簡報，為了讓大家都聽得懂，Blame 很認真的在打每一個字。
 但大家看起來都興致缺缺，Blame 根本不知道是他的簡報做太爛，還是教的東西太簡單或太難。
