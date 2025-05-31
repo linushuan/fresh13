@@ -13,19 +13,19 @@
             "index": 1,
             "score": 0,
             "text": "$q = 1$",
-            "validators": []
+            "validators": ["val-qeq1.cpp"]
         },
         "keq1": {
             "index": 2,
             "score": 0,
             "text": "$k = 1$",
-            "validators": []
+            "validators": ["val-keq1.cpp"]
         },
         "lr103": {
             "index": 3,
             "score": 0,
             "text": "$1 \\le l \\le r \\le 10^3$",
-            "validators": []
+            "validators": ["val-lr103.cpp"]
         },
         "full": {
             "index": 4,
