@@ -13,13 +13,13 @@
             "index": 1,
             "score": 0,
             "text": "$n \\le 100$",
-            "validators": []
+            "validators": ["val-n3.cpp"]
         },
         "n2": {
             "index": 2,
             "score": 0,
             "text": "$n \\le 2000$",
-            "validators": []
+            "validators": ["val-n2.cpp"]
         },
         "full": {
             "index": 3,
