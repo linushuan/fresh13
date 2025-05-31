@@ -14,7 +14,7 @@
             "score": 0,
             "text": "$n=1$",
             "validators": ["validator1.cpp"]
-        }
+        },
         "2": {
             "index": 2,
             "score": 100,
