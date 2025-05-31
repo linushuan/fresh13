@@ -1,10 +1,10 @@
 # 速通麥塊
 
-<!-- \begin{figure}[h]
+\begin{figure}[h]
 \centering
-\includegraphics[width=2in]{TODO.jpg}
-\caption{TODO: 圖片說明}
-\end{figure} -->
+\includegraphics[width=5in]{photo.jpg}
+\caption{Fake fact: 西瓜長在樹上 photo was drawn by blame}
+\end{figure}
 
 Blame 與 tw87 正在速通麥塊 (**麥**當我 - **塊**陶阿)，挑戰的就是自我，遊戲規則大致如下:
 
