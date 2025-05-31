@@ -5,8 +5,141 @@ manual sample-02.in
 @subtask nqsmall
 manual manual-01.in
 
+gen 200 200 nf96DBa8
+gen 199 199 vkiaAPL3
+gen 198 198 aw02uwPy
+gen 197 197 VzjjqXPl
+gen 196 196 6CEi2rat
+
+gen 200 195 CynghiK8
+gen 199 196 k4Pz9hzk
+gen 198 197 Mtp7M9fF
+gen 197 198 SaZOL7de
+gen 196 199 rQaU0k1w
+
+genchain 200 200 GvNC2TWq
+genchain 199 199 aVaWeVV6
+genchain 198 198 PBzPLrR2
+genchain 197 197 wVNZ8Zoo
+genchain 196 196 3juWggX9
+
+genchain 200 195 6ZM9BClx
+genchain 199 196 t5xzH5Ca
+genchain 198 197 N5S1m4Pl
+genchain 197 198 sytBGpJ9
+genchain 196 199 AYuAPhyc
+
+genjelly 200 195 CI4SWcSg
+genjelly 199 196 FnvNpqBc
+genjelly 198 197 YdzgwfnW
+genjelly 197 198 lhb5b0dY
+genjelly 196 199 0BXd99cp
+
+
+@subtask wle2
+
+genwle2 200000 199995 tlMjiGsK
+genwle2 199999 199996 lq99XBqT
+genwle2 199998 199997 h7GQiqb5
+genwle2 199997 199998 7YVBzIa5
+genwle2 199996 199999 tLDVzPoW
+
+genwle2 200000 200000 sAOfsZ0U
+genwle2 199999 199999 VvZtTWqp
+genwle2 199998 199998 OP9aiMRx
+genwle2 199997 199997 42fD22JA
+genwle2 199996 199996 urc3Ainz
+
+genchainwle2 200000 200000 DROV1YM4
+genchainwle2 199999 199999 O1vqERmi
+genchainwle2 199998 199998 uJioS1pT
+genchainwle2 199997 199997 haTyOMLE
+genchainwle2 199996 199996 E8oI9Zna
+
+genchainwle2 200000 199995 x4lM5LFv
+genchainwle2 199999 199996 jyckuZbE
+genchainwle2 199998 199997 PD1GEJDb
+genchainwle2 199997 199998 EzvAFG9A
+genchainwle2 199996 199999 CRGlnivo
+
+genjellywle2 200000 199995 EWLCW0Q3
+genjellywle2 199999 199996 sNSeiJdt
+genjellywle2 199998 199997 gd9fozBy
+genjellywle2 199997 199998 5hHVZ8Y6
+genjellywle2 199996 199999 DtxSoAzP
+
 @subtask nsmall
 manual manual-01.in
 
+gen 200 200000 a4SNievg
+gen 199 199999 ZdEHbQRG
+gen 198 199998 nfcwmMSL
+gen 197 199997 7EjojSEh
+gen 196 199996 IxWvA6YV
+
+gen 200 199995 4VHjqiYj
+gen 199 199996 CoYvA0UG
+gen 198 199997 6H0YAxPB
+gen 197 199998 0kZ8c6kL
+gen 196 199999 AmnBppvf
+
+genchain 200 199995 iIjpnYnl
+genchain 199 199996 PHsQspQV
+genchain 198 199997 3N7RWCvk
+genchain 197 199998 tFIqFDeq
+genchain 196 199999 xzDKDF7C
+
+genchain 200 200000 Wz6OmyEi
+genchain 199 199999 1SiedPF7
+genchain 198 199998 b19CT6Mr
+genchain 197 199997 fIj4nIzk
+genchain 196 199996 G8eZcaCC
+
+@subtask qeq1
+
+gen 200000 1 A3TtCO9i
+gen 199999 1 sAlF1H9e
+gen 199998 1 PtFITSsD
+gen 199997 1 ciu4AgFa
+gen 199996 1 440lse7V
+gen 199995 1 ONsheGSG
+gen 199994 1 6UPdcEFW
+gen 199993 1 Oxg8c3GK
+gen 199992 1 Iq43w7gS
+gen 199991 1 kEOH13Ts
+
+genchain 200000 1 FOtpaZuu
+genchain 199999 1 nDXjuW46
+genchain 199998 1 hnxaxWWP
+genchain 199997 1 F9ml3X6v
+genchain 199996 1 nbH9OjK6
+
+genjelly 200000 1 ZQSfOqgq
+genjelly 199999 1 mBWlZLHa
+genjelly 199998 1 yYZCq4i3
+genjelly 199997 1 SVMaXntA
+genjelly 199996 1 5uzFG5D4
+
+
 @subtask full
 manual manual-01.in
+
+gen 200000 199995 DLCcHGxm
+gen 199999 199996 XwtyAsRr
+gen 199998 199997 DIkQV469
+gen 199997 199998 6DojwxcA
+gen 199996 199999 6TgUSsnW
+
+gen 200000 200000 wbdrnATX
+gen 199999 199999 9Z2AmWiy
+gen 199998 199998 dDceFfVR
+gen 199997 199997 sNSYrzEF
+gen 199996 199996 h2Jl4cjD
+
+genjelly 200000 199995 VpXXa4hO
+genjelly 199999 199996 vv2NK7k4
+genjelly 199998 199997 HCVCthPw
+genjelly 199997 199998 xzrt0Qvd
+genjelly 199996 199999 IRKASQ1f
+
+

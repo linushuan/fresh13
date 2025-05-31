@@ -15,20 +15,26 @@
             "text": "$1 \\le N, Q \\le 200$",
             "validators": []
         },
-        "nsmall": {
+        "wle2": {
             "index": 2,
+            "score": 0,
+            "text": "$1 \\le W_i \\le 2$",
+            "validators": []
+        },
+        "nsmall": {
+            "index": 3,
             "score": 0,
             "text": "$1 \\le N \\le 200$",
             "validators": []
         },
         "qeq1": {
-            "index": 3,
+            "index": 4,
             "score": 0,
             "text": "$Q = 1$",
             "validators": []
         },
         "full": {
-            "index": 4,
+            "index": 5,
             "score": 100,
             "text": "無額外限制",
             "validators": []
