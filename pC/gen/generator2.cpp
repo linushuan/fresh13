@@ -31,7 +31,7 @@ int main(int argc, char* argv[])
 	registerGen(argc, argv, 1);
 	int n=rnd.next(1, 20);
 	int q=rnd.next(1, 200000);
-	cout<<n<<endl;
+	cout<<n<<' '<<q<<endl;
 	for(int i=1;i<=(1<<n);i++)
 	{
 		int l=rnd.next(1, 10);
