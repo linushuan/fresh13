@@ -26,6 +26,12 @@ nqsmall 1-23
 nqsmall 1-24
 nqsmall 1-25
 nqsmall 1-26
+nqsmall 1-27
+nqsmall 1-28
+nqsmall 1-29
+nqsmall 1-30
+nqsmall 1-31
+nqsmall 1-32
 wle2 2-01
 wle2 2-02
 wle2 2-03
@@ -51,6 +57,7 @@ wle2 2-22
 wle2 2-23
 wle2 2-24
 wle2 2-25
+wle2 2-26
 nsmall 3-01
 nsmall 3-02
 nsmall 3-03
@@ -72,6 +79,12 @@ nsmall 3-18
 nsmall 3-19
 nsmall 3-20
 nsmall 3-21
+nsmall 3-22
+nsmall 3-23
+nsmall 3-24
+nsmall 3-25
+nsmall 3-26
+nsmall 3-27
 qeq1 4-01
 qeq1 4-02
 qeq1 4-03
@@ -92,6 +105,12 @@ qeq1 4-17
 qeq1 4-18
 qeq1 4-19
 qeq1 4-20
+qeq1 4-21
+qeq1 4-22
+qeq1 4-23
+qeq1 4-24
+qeq1 4-25
+qeq1 4-26
 full 5-01
 full 5-02
 full 5-03
@@ -108,3 +127,9 @@ full 5-13
 full 5-14
 full 5-15
 full 5-16
+full 5-17
+full 5-18
+full 5-19
+full 5-20
+full 5-21
+full 5-22
