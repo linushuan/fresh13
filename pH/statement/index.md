@@ -3,7 +3,7 @@
 \begin{figure}[h]
 \centering
 \includegraphics[width=5in]{photo.jpg}
-\caption{Fake fact: 西瓜長在樹上 photo was drawn by blame}
+\caption{Hummmmm Guess who is he photo was drawn by blame}
 \end{figure}
 
 Blame 與 tw87 正在速通麥塊 (**麥**當我 - **塊**陶阿)，挑戰的就是自我，遊戲規則大致如下:
