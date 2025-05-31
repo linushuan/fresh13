@@ -1,8 +1,51 @@
 # see https://github.com/ioi-2017/tps/blob/master/docs/README.md#gendata
 # TODO
 @subtask samples
-manual example-1.in
+manual sample-1.in
 
-@subtask full
-gen	20
-gen	30
+@subtask 1
+
+generator1 F2OOUzDn
+generator1 16kYpfOA
+generator1 XDkspQJL
+generator1 gQjcXbHb
+generator1 6TKpaPVM
+generator1 p4iIFxhR
+generator1 VxIDWj0b
+generator1 Lnipoc1e
+generator1 hHmOYjd3
+generator1 EYL7AbjP
+generator1 uVtqweVl
+generator1 Fbiu6Mdz
+generator1 TKjBOK4L
+generator1 h1qlIbzH
+generator1 pE818KUE
+generator1 11tGs7Nv
+generator1 MgYc88eL
+generator1 yJJvq8Oz
+generator1 us9NY0Go
+generator1 zyQIpEma
+
+@subtask 2
+
+generator2 bCAfXxtn
+generator2 UeelwLwS
+generator2 wHskalwU
+generator2 pNxNYG8M
+generator2 ATI9RIp7
+generator2 YKyzPPbw
+generator2 8MEoPfYs
+generator2 jXXU5nrj
+generator2 DlTq49eD
+generator2 XA8TNqUY
+generator2 2Ug6n0Yx
+generator2 YcFITaJ1
+generator2 CfYSoZRi
+generator2 WcKJRuMz
+generator2 JC3gJX5W
+generator2 hsYgaLT4
+generator2 DOrxdpHS
+generator2 lw27wrPt
+generator2 WQ9i6IVZ
+generator2 hymiZ9e1
+
