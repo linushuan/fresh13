@@ -4,7 +4,7 @@
 	"name": "Fresh13_SpeedRun",
 	"title": "速通麥塊",
 	"memory_limit": 512,
-	"time_limit": 3.0,
+	"time_limit": 7.0,
 	"type": "Batch",
 	"description": "",
 	"tps_web_url": "",

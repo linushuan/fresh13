@@ -1,8 +1,67 @@
-# see https://github.com/ioi-2017/tps/blob/master/docs/README.md#gendata
-# TODO
 @subtask samples
-manual example-1.in
+manual sample-01.in
+manual sample-02.in
+
+@subtask brute1
+gen 2000 1 2000 qKgK4le7
+gen 2000 2 2000 d0BV7lW4
+gen 2000 3 2000 repLDGA5
+gen 2000 4 2000 JW42NVKG
+gen 2000 5 2000 wnLEPdJ4
+
+genallqry 2000 1 2000 aMwyVkoH
+genallqry 2000 2 2000 j7yD4FJ3
+genallqry 2000 3 2000 Ldk3G3aG
+genallqry 2000 4 2000 7LBAPwqk
+genallqry 2000 5 2000 2fDjDWDc
+
+@subtask brute2
+genallqry 100000 1 1 hFSm9usn
+genallqry 100000 2 1 gSQkLJpQ
+genallqry 100000 3 1 h425UOxT
+genallqry 100000 4 1 pneHZa5Z
+genallqry 100000 5 1 huXkRlSf
+
+genallqry 100000 1 1 9M7u4jZ0
+genallqry 100000 2 1 PjJYz1XB
+genallqry 100000 3 1 JcfD3Oex
+genallqry 100000 4 1 hfqFvV7z
+genallqry 100000 5 1 wStYxecb
+
+@subtask brute3
+genallqry 100000 1 100000 YBXd5TkU
+genallqry 100000 2 100000 6nE5oPUY
+genallqry 100000 3 100000 8DqSajLK
+genallqry 100000 4 100000 LY9nXCr1
+genallqry 100000 5 100000 sxWf7UsB
+
+@subtask brute4
+gen 50000 1 50000 SiLIMvda
+gen 50000 2 50000 EIoicNsT
+gen 50000 3 50000 PgZ8EXO5
+gen 50000 4 50000 Fx5Ip2YY
+gen 50000 5 50000 Ru76oGGC
+
+genallqry 50000 1 50000 6tNdafBe
+genallqry 50000 2 50000 vJGABcBZ
+genallqry 50000 3 50000 0DANIezF
+genallqry 50000 4 50000 2wq8z0kw
+genallqry 50000 5 50000 srZzGmC0
+
 
 @subtask full
-gen	20
-gen	30
+gen 100000 1 100000 o4x0OkHa
+gen 100000 2 100000 jsaYX9SF
+gen 100000 3 100000 NEVd8vZL
+gen 100000 4 100000 3zYmsLGR
+gen 100000 5 100000 kfs896M8
+
+genallqry 100000 1 100000 4jep70eG
+genallqry 100000 2 100000 oCMBVW1r
+genallqry 100000 3 100000 y9oRX5PP
+genallqry 100000 4 100000 aPQ458V9
+genallqry 100000 5 100000 Pi7PQYAK
+
+
+
+

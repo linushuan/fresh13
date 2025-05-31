@@ -19,7 +19,7 @@ signed main() {
 			vector<long long> dp(r+1);
 			long long ans = 0;
 			for(int i = l; i <= r; i++) {
-				for(int j = 1; j <= m; j++) if(i-j >= 1) {
+				for(int j = 1; j <= m; j++) if(i-j >= l) {
 					dp[i] = max(dp[i-j] + alpha[j] * beta[i], dp[i]);
 				}
 				dp[i] += a[i];
