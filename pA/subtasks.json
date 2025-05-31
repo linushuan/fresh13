@@ -18,13 +18,13 @@
         "2": {
             "index": 2,
             "score": 0,
-            "text": "$m \leq 50, n \leq 50$",
+            "text": "$m \\leq 50, n \\leq 50$",
             "validators": ["validator2.cpp"]
         },
         "3": {
             "index": 3,
             "score": 0,
-            "text": "$m \leq 500, n \leq 500$",
+            "text": "$m \\leq 500, n \\leq 500$",
             "validators": ["validator3.cpp"]
         },
         "4": {
