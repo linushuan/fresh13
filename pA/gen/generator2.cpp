@@ -1,4 +1,5 @@
 #include "testlib.h"
+#include "jngen.h"
 #include<bits/stdc++.h>
 using namespace std;
 const int maxn=1e9, minn=-1e9;
