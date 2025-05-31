@@ -3,22 +3,22 @@
 using namespace std;
 int n, q;
 void validate_string(string str) {
-    // ÀË¬d¦r¦ê¬O§_¥u¥]§t¤j¤p¼g¦r¥À©MªÅ®æ
+    // æª¢æŸ¥å­—ä¸²æ˜¯å¦åªåŒ…å«å¤§å°å¯«å­—æ¯å’Œç©ºæ ¼
     for (char c : str) {
         ensuref((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z') || (c == ' '), 
                 "String contains invalid character: %c", c);
     }
  
-    // ÀË¬d¦r¦êªºªø«×¬O§_²Å¦XÃD¥Ø­n¨D
+    // æª¢æŸ¥å­—ä¸²çš„é•·åº¦æ˜¯å¦ç¬¦åˆé¡Œç›®è¦æ±‚
     ensuref(str.size() <= 10, "String is too long: %d", (int)str.size());
 }
 void validate_query(string str) {
-    // ÀË¬d¦r¦ê¬O§_¥u¥]§t¤j¤p¼g¦r¥À©MªÅ®æ
+    // æª¢æŸ¥å­—ä¸²æ˜¯å¦åªåŒ…å«å¤§å°å¯«å­—æ¯å’Œç©ºæ ¼
     for (char c : str) {
         ensuref((c == '0' || c == '1'), "Query contains invalid character: %c", c);
     }
  
-    // ÀË¬d¦r¦êªºªø«×¬O§_²Å¦XÃD¥Ø­n¨D
+    // æª¢æŸ¥å­—ä¸²çš„é•·åº¦æ˜¯å¦ç¬¦åˆé¡Œç›®è¦æ±‚
     ensuref(str.size() == n, "Query is too long or too short: %d", (int)str.size());
 }
 int main(int argc, char* argv[])
@@ -32,14 +32,13 @@ int main(int argc, char* argv[])
 	{
 	    string s = inf.readLine();
     	validate_string(s);
-    	inf.readEof();
 	}
 	for(int i=1;i<=q;i++)
 	{
 		string s = inf.readLine();
     	validate_query(s);
-    	inf.readEof();
 	}
+	inf.readEof();
 	return 0;
 }
 
