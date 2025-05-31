@@ -30,13 +30,15 @@ int main(int argc, char* argv[])
 	inf.readEoln();
 	for(int i=1;i<=(1<<n);i++)
 	{
-	    string s = inf.readLine();
-    	validate_string(s);
+	    	string s = inf.readLine();
+    		validate_string(s);
+		inf.readEoln();
 	}
 	for(int i=1;i<=q;i++)
 	{
 		string s = inf.readLine();
-    	validate_query(s);
+    		validate_query(s);
+		inf.readEoln();
 	}
 	inf.readEof();
 	return 0;
