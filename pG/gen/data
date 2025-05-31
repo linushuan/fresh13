@@ -35,6 +35,12 @@ genjelly 198 197 YdzgwfnW
 genjelly 197 198 lhb5b0dY
 genjelly 196 199 0BXd99cp
 
+hackbinarytree 200 200 absaz
+hackchain 200 200 qcwko
+hackdistinctpow 200 200 itksb
+hacksmallhighbit 200 200 rnzlp
+hacksplitchain 200 200 aypgh
+hackstar 200 200 lexcs
 
 @subtask wle2
 
@@ -68,6 +74,8 @@ genjellywle2 199998 199997 gd9fozBy
 genjellywle2 199997 199998 5hHVZ8Y6
 genjellywle2 199996 199999 DtxSoAzP
 
+hackchain 200000 200000 swvjm
+
 @subtask nsmall
 manual manual-01.in
 
@@ -95,6 +103,13 @@ genchain 198 199998 b19CT6Mr
 genchain 197 199997 fIj4nIzk
 genchain 196 199996 G8eZcaCC
 
+hackbinarytree 200 200000 skkyi
+hackchain 200 200000 jncnk
+hackdistinctpow 200 200000 kcxvf
+hacksmallhighbit 200 200000 fguow
+hacksplitchain 200 200000 lsjtw
+hackstar 200 200000 rbako
+
 @subtask qeq1
 
 gen 200000 1 A3TtCO9i
@@ -120,6 +135,14 @@ genjelly 199998 1 yYZCq4i3
 genjelly 199997 1 SVMaXntA
 genjelly 199996 1 5uzFG5D4
 
+hackbinarytree 200000 1 kjwjk
+hackchain 200000 1 zdfoj
+hackdistinctpow 200000 1 mmyqe
+hacksmallhighbit 200000 1 vpeqa
+hacksplitchain 200000 1 krysn
+hackstar 200000 1 gobha
+
+
 
 @subtask full
 manual manual-01.in
@@ -141,5 +164,13 @@ genjelly 199999 199996 vv2NK7k4
 genjelly 199998 199997 HCVCthPw
 genjelly 199997 199998 xzrt0Qvd
 genjelly 199996 199999 IRKASQ1f
+
+hackbinarytree 200000 200000 taisj
+hackchain 200000 200000 vrqso
+hackdistinctpow 200000 200000 oebbt
+hacksmallhighbit 200000 200000 hbdeb
+hacksplitchain 200000 200000 qqmnd
+hackstar 200000 200000 eylko
+
 
 
