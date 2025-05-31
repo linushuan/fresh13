@@ -13,7 +13,7 @@ string generate_string(int length) {
  
     return result;
 }
-string ans(int length)
+string ans1(int length)
 {
 	const string chars = "01";
     string result;
@@ -39,7 +39,7 @@ int main(int argc, char* argv[])
 	}
 	for(int i=1;i<=q;i++)
 	{
-		cout<<ans(n)<<"\n";
+		cout<<ans1(n)<<"\n";
 	}
 	return 0;
 }
