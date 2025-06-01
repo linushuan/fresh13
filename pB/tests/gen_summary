@@ -1,123 +1,84 @@
 # test_name gen_line_number gen_line_content
 0-01	  2	manual sample-01.in
 0-02	  3	manual sample-02.in
-1-01	  6	gensneq 8zhqeUOP
-1-02	  7	gensneq rln5gBEJ
-1-03	  8	gensneq hTCcff32
-1-04	  9	gensneq dGcgcyGf
-1-05	 10	gensneq qWo3shGA
-1-06	 11	gensneq EFooIzHR
-1-07	 12	gensneq nM5EucZh
-1-08	 13	gensneq NusZRjlC
-1-09	 14	gensneq qocKtb3L
-1-10	 15	gensneq igfEbmoE
-2-01	 18	genbrute1 qOsF8Qwj
-2-02	 19	genbrute1 N8cjxSPF
-2-03	 20	genbrute1 wK8tVBLJ
-2-04	 21	genbrute1 k3U2oKWh
-2-05	 22	genbrute1 wHyLbciq
-2-06	 23	genbrute1 F9DA81AD
-2-07	 24	genbrute1 d03lVdEX
-2-08	 25	genbrute1 gnyIoezV
-2-09	 26	genbrute1 2dMVN1xA
-2-10	 27	genbrute1 izQFoKJQ
-2-11	 29	genextrem2 a
-2-12	 30	genextrem2 h
-2-13	 31	genextrem2 i
-2-14	 32	genextrem2 j
-2-15	 33	genextrem2 y
-2-16	 34	genextrem2 z
-2-17	 36	genbrute1-2 Cyg8GNPs
-2-18	 37	genbrute1-2 mzVp2JFd
-2-19	 38	genbrute1-2 mgj3AC0h
-2-20	 39	genbrute1-2 cjGZGXOh
-2-21	 40	genbrute1-2 22MTPxuV
-2-22	 41	genbrute1-2 3NVsGuIa
-2-23	 42	genbrute1-2 HNK9sK48
-2-24	 43	genbrute1-2 8xv3Wqna
-2-25	 44	genbrute1-2 9pJEFF9A
-2-26	 45	genbrute1-2 pEKDZsUO
-2-27	 47	manual manual-03.in
-2-28	 48	manual manual-04.in
-3-01	 51	manual manual-04.in
-3-02	 52	manual manual-01.in
-3-03	 53	manual manual-02.in
-3-04	 54	manual manual-03.in
-3-05	 56	genbrute2 gKhlOk8t
-3-06	 57	genbrute2 OQaq6IIF
-3-07	 58	genbrute2 0gtbiGuJ
-3-08	 59	genbrute2 aI0FiQ6S
-3-09	 60	genbrute2 oWVvOXaD
-3-10	 61	genbrute2 gxGvq7Jv
-3-11	 62	genbrute2 YQoacMBW
-3-12	 63	genbrute2 zPWgqZpY
-3-13	 64	genbrute2 cIa59FB9
-3-14	 65	genbrute2 z9wNsdf8
-3-15	 67	genextrem3 a
-3-16	 68	genextrem3 f
-3-17	 69	genextrem3 g
-3-18	 70	genextrem3 y
-3-19	 71	genextrem3 z
-3-20	 73	genbrute2extrem a
-3-21	 74	genbrute2extrem b
-3-22	 75	genbrute2extrem c
-3-23	 76	genbrute2extrem k
-3-24	 77	genbrute2extrem z
-4-01	 80	manual manual-04.in
-4-02	 81	genqeq1 yfc3dk44
-4-03	 82	genqeq1 T9OGvHoY
-4-04	 83	genqeq1 cHjAqbz1
-4-05	 84	genqeq1 bznYYjVu
-4-06	 85	genqeq1 CpUc6lnu
-4-07	 86	genqeq1 PlBBgCUJ
-4-08	 87	genqeq1 ksaqlpPq
-4-09	 88	genqeq1 jYqKbIqI
-4-10	 89	genqeq1 soX0mTPZ
-4-11	 90	genqeq1 iuSAOtw6
-4-12	 92	genqeq1-2 jZF8w2hQ
-4-13	 93	genqeq1-2 voXLhha8
-4-14	 94	genqeq1-2 TV20srwj
-4-15	 95	genqeq1-2 uDvFJ3cL
-4-16	 96	genqeq1-2 TilkBcGL
-4-17	 97	genqeq1-2 uKF72cUF
-4-18	 98	genqeq1-2 uH8Bi7xE
-4-19	 99	genqeq1-2 2SYfafoc
-4-20	100	genqeq1-2 l7ATPecS
-4-21	101	genqeq1-2 qginFw5i
-4-22	103	genextrem4 a
-4-23	104	genextrem4 f
-4-24	105	genextrem4 g
-4-25	106	genextrem4 y
-4-26	107	genextrem4 z
-5-01	110	manual manual-04.in
-5-02	111	genbrute3 TUKyFl5j
-5-03	112	genbrute3 O7vl5H9q
-5-04	113	genbrute3 TvAKhQMU
-5-05	114	genbrute3 5JYvzVox
-5-06	115	genbrute3 vo74VsGs
-5-07	116	genbrute3 PL2HyV6h
-5-08	117	genbrute3 tAJ3Y6Q3
-5-09	118	genbrute3 YtZSSmc0
-5-10	119	genbrute3 TN4DUbin
-5-11	120	genbrute3 9qbfb54G
-5-12	122	genbrute3extrem a
-5-13	123	genbrute3extrem b
-5-14	124	genbrute3extrem x
-5-15	125	genbrute3extrem y
-5-16	126	genbrute3extrem z
-6-01	129	gen AmRPojSv
-6-02	130	gen d6DfEztv
-6-03	131	gen Ko7LSH7n
-6-04	132	gen tCh9CoKk
-6-05	133	gen 5CSAy1CH
-6-06	134	gen XSXGGMGw
-6-07	135	gen lxe5izqy
-6-08	136	gen TN2ro4GM
-6-09	137	gen tVlr8uoH
-6-10	138	gen dbWSkziF
-6-11	140	genextrem a
-6-12	141	genextrem b
-6-13	142	genextrem c
-6-14	143	genextrem l
-6-15	144	genextrem t
-6-16	145	genextrem z
+1-01	  6	gensneq 2500 2500 1000000 OW5nvleZ
+1-02	  7	gensneq 2500 2499 1000000 cPFQFpQ3
+1-03	  8	gensneq 2500 2498 1000000 htGgYFoO
+1-04	  9	gensneq 2500 2497 1000000 b0SrNOOq
+1-05	 10	gensneq 2500 2496 1000000 Vgm2UAbc
+1-06	 12	gensneq 2500 1 1000000 FEXqOZ9G
+1-07	 13	gensneq 2500 2 1000000 Ed8I9A4e
+1-08	 14	gensneq 2500 3 1000000 MsIUF9iC
+1-09	 15	gensneq 2500 4 1000000 WytZKJCa
+1-10	 16	gensneq 2500 5 1000000 BIDeVMQi
+1-11	 18	gensneq 2500 1500 1000000 7bZnGWUr
+1-12	 19	gensneq 2500 1501 1000000 VFfHbwy6
+1-13	 20	gensneq 2500 1502 1000000 KunmIBkw
+1-14	 21	gensneq 2500 1503 1000000 j4S2nYTy
+1-15	 22	gensneq 2500 1504 1000000 VuRpgSp6
+2-01	 25	gen 100 100 1 ku3GGg5f
+2-02	 26	gen 100 99 1 PYzP8cuA
+2-03	 27	gen 100 98 1 Qn69ibpO
+2-04	 28	gen 100 97 1 9CZbLvfO
+2-05	 29	gen 100 96 1 4MNfL5QB
+2-06	 31	gen 99 99 1 ik5dlrVn
+2-07	 32	gen 98 98 1 ZdZitqIo
+2-08	 33	gen 97 97 1 cylvXjad
+2-09	 34	gen 96 96 1 2wg3lCLh
+2-10	 36	manual manual-03.in
+2-11	 37	manual manual-04.in
+3-01	 40	manual manual-04.in
+3-02	 41	manual manual-01.in
+3-03	 42	manual manual-02.in
+3-04	 43	manual manual-03.in
+3-05	 45	gen 1000 1000 10 EoXTCtfP
+3-06	 46	gen 1000 999 10 ekiBPw4e
+3-07	 47	gen 1000 998 10 uMEl3k9Z
+3-08	 48	gen 1000 997 10 0HJBGsbu
+3-09	 49	gen 1000 996 10 57WbLLEo
+4-01	 52	manual manual-04.in
+4-02	 54	gen 2500 2500 1 1khHOnvI
+4-03	 55	gen 2500 2499 1 wMObat4E
+4-04	 56	gen 2500 2498 1 Jj2h49pv
+4-05	 57	gen 2500 2497 1 atvQuNim
+4-06	 58	gen 2500 2496 1 Ee4C74k6
+4-07	 60	genalleq 2500 2500 o 1 B3L7QeMf
+4-08	 61	genalleq 2500 2499 h 1 KIt67Xlj
+4-09	 62	genalleq 2500 2498 r 1 7XPvScRC
+4-10	 63	genalleq 2500 2497 w 1 abPPynff
+4-11	 64	genalleq 2500 2496 d 1 56dMkwgN
+5-01	 68	gen 500 500 1000000 z0NHVHD1
+5-02	 69	gen 500 499 1000000 C1mr1eaL
+5-03	 70	gen 500 498 1000000 tmkVcDSl
+5-04	 71	gen 500 497 1000000 rY79kiiq
+5-05	 72	gen 500 496 1000000 Bahm9yth
+5-06	 74	genalleq 500 500 n 1000000 TOc7go4T
+5-07	 75	genalleq 500 499 i 1000000 5pvkyIhK
+5-08	 76	genalleq 500 498 g 1000000 ke7lMIuZ
+5-09	 77	genalleq 500 497 g 1000000 i6Db6qSp
+5-10	 78	genalleq 500 496 a 1000000 lsHvEZ76
+6-01	 81	gen 2500 2500 1000000 hEko4MLw
+6-02	 82	gen 2500 2499 1000000 eAuq72ih
+6-03	 83	gen 2500 2498 1000000 4adfzPXq
+6-04	 84	gen 2500 2497 1000000 bIb2BZCS
+6-05	 85	gen 2500 2496 1000000 66YRE9CV
+6-06	 87	gen 2500 1 1000000 tC8EreFm
+6-07	 88	gen 2500 2 1000000 M3kpYaMC
+6-08	 89	gen 2500 3 1000000 KkRMRp5t
+6-09	 90	gen 2500 4 1000000 cYipX3n1
+6-10	 91	gen 2500 5 1000000 N34EyJu9
+6-11	 93	gen 2500 1500 1000000 UNZGSoNo
+6-12	 94	gen 2500 1501 1000000 nQHdlAvg
+6-13	 95	gen 2500 1502 1000000 x1hiZJF8
+6-14	 96	gen 2500 1503 1000000 j9GJeXLR
+6-15	 97	gen 2500 1504 1000000 gTbRJk5x
+6-16	 99	genalleq 2500 2500 g 1000000 gBP3W8hh
+6-17	100	genalleq 2500 2499 d 1000000 ctoqoJX5
+6-18	101	genalleq 2500 2498 w 1000000 g16zrAh4
+6-19	102	genalleq 2500 2497 h 1000000 9f9CypdD
+6-20	103	genalleq 2500 2496 n 1000000 jy4z5zEB
+6-21	105	gensneq 2500 2500 1000000 HGlUr0gV
+6-22	106	gensneq 2500 2499 1000000 Ys5TLwF9
+6-23	107	gensneq 2500 2498 1000000 BYhcMFrQ
+6-24	108	gensneq 2500 2497 1000000 K2EO0oRV
+6-25	109	gensneq 2500 2496 1000000 VY8nOIfL
