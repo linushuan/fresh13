@@ -1,6 +1,8 @@
 #include <bits/stdc++.h>
 using namespace std;
-signed main() {
+#define int long long 
+signed main() 
+{
 	ios::sync_with_stdio(false), cin.tie(0);
 	int n, q, k; cin >> n >> q >> k;
 	vector<array<int, 3> > tmp;
@@ -17,7 +19,7 @@ signed main() {
 	}
 	sort(tmp.begin(), tmp.end());
 	multiset<int> mst1, mst2;
-	long long sum = 0;
+	int sum = 0;
 	for(auto &[a, b, c] : tmp) {
 		if(b == -1) {
 			mst1.insert(c);
