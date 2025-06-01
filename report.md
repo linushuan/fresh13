@@ -37,7 +37,7 @@
 | F | 0<br>$n \leq 10^6$ | 0<br>$q=1$ | 100<br>無額外限制 |
 | G | 0<br>$1 \le N, Q \le 200$ | 0<br>$1 \le W_i \le 2$ | 0<br>$1 \le N \le 200$ | 0<br>$Q = 1$ | 100<br>無額外限制 |
 | H | 0<br>$1 \le N, Q \le 10$ | 0<br>$Q = 1$ | 0<br>Blame 不會有心意轉變的想法 | 0<br>$1 \le N, Q \le 1 \cdot 10^4$ | 100<br>無額外限制 |
-| I | 0<br>$a_{ij}=1$ | 0<br>$n \le 50$ | 0<br>$n \le 100$ | 100<br>無額外限制 |
+| I | 0<br>$a_{ij}=1$ | 0<br>$n \le 50$ | 0<br>$n \le 200$ | 100<br>無額外限制 |
 
 <!-- subtasks end -->
 
