@@ -23,18 +23,18 @@ $-10^9 \le x_i \le 10^9$
 
 \clearpage
 
-## 範例輸入1
+## 範例輸入 1
 \testfile{0-01.in}
 
-## 範例輸出1
+## 範例輸出 1
 \testfile{0-01.out}
 
 範例1解釋:
 可以選擇 10+(-3)+5 這些元素讓總和最大
 
-## 範例輸入2
-\testfile{0-01.in}
+## 範例輸入 2
+\testfile{0-02.in}
 
-## 範例輸出2
-\testfile{0-01.out}
+## 範例輸出 2
+\testfile{0-02.out}
 
