@@ -46,8 +46,8 @@ genallqry 50000 2 50000 mzHfZ8A3
 genallqry 50000 3 50000 nEdnml3J
 genallqry 50000 4 50000 ndF9viqD
 genallqry 50000 5 50000 yDuUxf4A
-genallqry 50000 6 50000 ZUbpSDQU
-genallqry 50000 6 50000 nLMKO8g5
+genallqry 50000 5 50000 ZUbpSDQU
+genallqry 50000 5 50000 nLMKO8g5
 
 @subtask brute4
 gen 10000 1 10000 SiLIMvda
@@ -87,15 +87,16 @@ genextrem 50000 3 50000 hApzKE4K
 genextrem 50000 4 50000 WAgK11dD
 genextrem 50000 5 50000 zG6DM80v
 
-genallqry 50000 6 50000 NMmoIQRF
-genallqry 50000 6 50000 cFDfvwrr
-genallqry 50000 6 50000 dQBqJUrG
-genallqry 50000 6 50000 WMCvwUU7
-genallqry 50000 6 50000 UnaRqZn4
-genallqry 50000 6 50000 AdH6dtwz
-genallqry 50000 6 50000 0kbZNhG5
-genallqry 50000 6 50000 OmmGRkUI
-genallqry 50000 6 50000 hbjCZefV
-genallqry 50000 6 50000 91VUztSx
+genallqry 50000 5 50000 iC7f7zh0
+genallqry 50000 5 50000 XN6Jgwi5
+genallqry 50000 5 50000 NVcHYn3v
+genallqry 50000 5 50000 mjw2XUvM
+genallqry 50000 5 50000 ALEtyd4H
+genallqry 50000 5 50000 LINC8wba
+genallqry 50000 5 50000 GaX9M7Ws
+genallqry 50000 5 50000 GejUTu3w
+genallqry 50000 5 50000 E1GrzaDu
+genallqry 50000 5 50000 JRZq4tLR
+
 
 
