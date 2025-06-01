@@ -16,7 +16,7 @@ int main()
         long long l = inf.readLong(1, 1000, format("l[%d]", i+1));
         inf.readSpace();
         long long r = inf.readLong(l, 1000, format("r[%d]", i+1));
-        ensure(l<=r)
+        ensure(l<=r);
         ensure(l<=1000 and l>=1);
         ensure(r<=1000 and r>=1);
         inf.readSpace();
