@@ -1,10 +1,10 @@
 # 寶箱怪阿祖北京烤鴨
 
-<!-- \begin{figure}[h]
+\begin{figure}[h]
 \centering
-\includegraphics[width=2in]{TODO.jpg}
+\includegraphics[width=5in]{TODO.jpg}
 \caption{TODO: 圖片說明}
-\end{figure} -->
+\end{figure}
 
 Blame 最近完成了一次大冒險，總共蒐集到了 $N$ 件寶物。第 $i$ 件寶物的能量記為 $w_i$ 。
 
