@@ -9,7 +9,9 @@ int main()
 {
     registerValidation();
     int N = inf.readInt(1, MAX_N, "N");
+    inf.readSpace();
     int Q = inf.readInt(1, 1 , "Q");
+    inf.readSpace();
     int K = inf.readInt(1, N, "K"); 
     ensure(Q==1);
     inf.readEoln();
