@@ -13,7 +13,7 @@ int main(int argc, char* argv[])
             if (i == j) {
                 cout << 0;
             } else {
-                cout << rnd.next(-INF, INF);
+                cout << rnd.next(1, INF);
             }
             if (j < n) {
                 cout << ' ';
