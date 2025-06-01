@@ -11,6 +11,7 @@ int main()
     int N = inf.readInt(1, MAX_N, "N");
     int Q = inf.readInt(1, 1 , "Q");
     int K = inf.readInt(1, N, "K"); 
+    ensure(Q==1);
     inf.readEoln();
     for (int i = 0; i < N; i++) {
         long long l = inf.readLong(1, INF, format("l[%d]", i+1));
