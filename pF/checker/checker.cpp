@@ -1,26 +1,30 @@
 #include <bits/stdc++.h>
+#include "testlib.h"
 using namespace std;
-long long aa[3][2];
-long long m(long long x)
-{
-	return x*x*x;
-}
 int main(int argc, char* argv[]) {
-    ifstream input(argv[1]);
-    ifstream correct_output(argv[2]);
-    ifstream user_output(argv[3]);
-
-    assert(user_output >> aa[0][0]);
-    correct_output >> aa[0][1];
-    if(correct_output==-1&&user_output==-1) cout<<1.0<<'\n';
-    else
-    {
-    	assert(user_output >> aa[1][0]);
-    	correct_output >> aa[1][1];
-    	assert(user_output >> aa[2][0]);
-    	correct_output >> aa[2][1];
-    	if(m(aa[0][0])+m(aa[1][0])+m(aa[2][0])==m(aa[0][1])+m(aa[1][1])+m(aa[2][1])) cout<<1.0<<endl;
-    	else cout<<0.0<<endl;
+	registerTestlibCmd(argc, argv);
+	int q = inf.readInt();
+	bool ok = true;
+	while(q--) {
+		int n = inf.readInt();
+		int A = ans.readInt();
+		if(A == -1) {
+			int B = ouf.readInt();
+			if(B != -1) {
+				ok = false;
+				break;
+			}
+		} else {
+            ans.readInt();
+            ans.readInt();
+			int a = ouf.readInt();
+			int b = ouf.readInt();
+			int c = ouf.readInt();
+			if(1ll*a*a*a + 1ll*b*b*b + 1ll*c*c*c != n) {
+				ok = false;
+				break;
+			}
+		}
 	}
-
+	quit(ok ? _ok : _wa);
 }
