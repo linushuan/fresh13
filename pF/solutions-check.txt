@@ -1,0 +1,10 @@
+correct.cpp
+solution            compile[OK]
+checker             compile[FAIL]
+exit-code: 2
+stdout:
+make: Entering directory '/home/runner/work/fresh13/fresh13/pF/checker'
+make: Leaving directory '/home/runner/work/fresh13/fresh13/pF/checker'
+stderr:
+make: *** No targets specified and no makefile found.  Stop.
+
