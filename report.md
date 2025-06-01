@@ -33,7 +33,7 @@
 | B | 0<br>$S_i \neq S_{i+1} \neq S_{i+2}, (1 \le i \le N-2)$ | 0<br>$Q = 1, 1 \le N \le 10^2$ | 0<br>$1 \le Q \le 10, 1 \le N \le 10^3$ | 0<br>$Q = 1$ | 0<br>$1 \le N \le 500$ | 100<br>無額外限制 |
 | C | 0<br>$n=1$ | 100<br>無額外限制 |
 | D | 0<br>$q = 1$ | 0<br>$k = 1$ | 0<br>$1 \le l \le r \le 10^3$ | 100<br>無額外限制 |
-| E | 0<br>$n \le 100$ | 0<br>$n \le 2000$ | 100<br>無額外限制 |
+| E | 0<br>$n \le 100$ | 0<br>$n \le 5000$ | 100<br>無額外限制 |
 | F | 0<br>$n \leq 10^6$ | 0<br>$q=1$ | 100<br>無額外限制 |
 | G | 0<br>$1 \le N, Q \le 200$ | 0<br>$1 \le W_i \le 2$ | 0<br>$1 \le N \le 200$ | 0<br>$Q = 1$ | 100<br>無額外限制 |
 | H | 0<br>$1 \le N, Q \le 10$ | 0<br>$Q = 1$ | 0<br>Blame 不會有心意轉變的想法 | 0<br>$1 \le N, Q \le 1 \cdot 10^4$ | 100<br>無額外限制 |
