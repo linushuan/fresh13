@@ -45,8 +45,10 @@ genbrute1-2 9pJEFF9A
 genbrute1-2 pEKDZsUO
 
 manual manual-03.in
+manual manual-04.in
 
 @subtask brute2
+manual manual-04.in
 manual manual-01.in
 manual manual-02.in
 manual manual-03.in
@@ -75,6 +77,7 @@ genbrute2extrem k
 genbrute2extrem z
 
 @subtask qeq1
+manual manual-04.in
 genqeq1 yfc3dk44
 genqeq1 T9OGvHoY
 genqeq1 cHjAqbz1
@@ -104,6 +107,7 @@ genextrem4 y
 genextrem4 z
 
 @subtask brute3
+manual manual-04.in
 genbrute3 TUKyFl5j
 genbrute3 O7vl5H9q
 genbrute3 TvAKhQMU
