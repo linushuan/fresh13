@@ -3,7 +3,7 @@
 \begin{figure}[h]
 \centering
 \includegraphics[width=5in]{photo.jpg}
-\caption{Fake fact: 西瓜長在樹上 photo was drawn by blame}
+\caption{Fake fact: 西瓜長在樹上 *Photo was drawn by blame}
 \end{figure}
 
 「樹鏈剖分，
