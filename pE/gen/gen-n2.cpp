@@ -6,7 +6,7 @@ static const int MAX_X = 1000000000;
 int main(int argc, char* argv[]) 
 {
     registerGen(argc, argv, 1);
-    int n = rnd.next(1000,2000);
+    int n = rnd.next(4000,5000);
     cout << n << '\n';
     for (int i = 1; i <= n; i++) {
         int x = rnd.next(-MAX_X, MAX_X);
