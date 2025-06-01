@@ -1,6 +1,6 @@
 #include "testlib.h"
 using namespace std;
-const int MAXN = 1e5;
+const int MAXN = 5e4;
 const int MAXQ = 1;
 int main(int argc, char* argv[]) {
 	registerValidation(argc, argv);

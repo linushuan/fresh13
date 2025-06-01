@@ -1,7 +1,7 @@
 #include "testlib.h"
 using namespace std;
-const int MAXN = 2e3;
-const int MAXQ = 2e3;
+const int MAXN = 10;
+const int MAXQ = 10;
 int main(int argc, char* argv[]) {
 	registerValidation(argc, argv);
 	int n = inf.readInt(1, MAXN, "n");
