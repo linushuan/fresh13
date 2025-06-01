@@ -20,7 +20,6 @@ int main() {
         }
         inf.readEoln();
     }
-    inf.readEof();
     set<int> q;
     for(int i=0;i<N;i++){
         int t = inf.readInt(1,N,"t");
@@ -28,4 +27,5 @@ int main() {
         q.insert(t);
     }
     ensure((int)q.size()==N);
+    inf.readEof();
 }
