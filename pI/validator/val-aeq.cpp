@@ -8,14 +8,11 @@ int main() {
     const int N = inf.readInt(1, 500, "N");
     ensure(N>=1 and N<=500);
     inf.readEoln();
-    set<int> vis;
     for (int i = 0; i < N; ++i) {
         for (int j = 0; j < N; ++j) {
-            int t = inf.readInt(-1000000000, 1000000000,"t");
-            vis.insert(t);
-            ensure((int)vis.size()==1);
+            int t = inf.readInt(0,1,"t");
             if(i==j) ensure(t==0);
-            else ensure(t==1);
+            else ensure(t==1);         
             if (j < N - 1) inf.readSpace();
         }
         inf.readEoln();
@@ -27,5 +24,6 @@ int main() {
         q.insert(t);
     }
     ensure((int)q.size()==N);
+    inf.readEoln();
     inf.readEof();
 }
