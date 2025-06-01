@@ -1,4 +1,3 @@
-#include "testlib.h"
 #include "jngen.h"
 #include<bits/stdc++.h>
 using namespace std;
@@ -13,7 +12,7 @@ int main(int argc, char* argv[])
 	cout<<m<<' '<<n<<"\n";
 	Polygon poly1 = rndg.convexPolygon(m, minn, minn, maxn, maxn);
 	Polygon poly2 = rndg.convexPolygon(n, minn, minn, maxn, maxn);
-	poly1.printTo(cout);
-	poly2.printTo(cout);
+	poly1.print();
+	poly2.print();
 	return 0;
 }
