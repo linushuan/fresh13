@@ -15,12 +15,14 @@
 $N$
 
 $$
-\begin{align}
-a_{11} & a_{12} & \cdots & a_{1N} \\
-a_{21} & a_{22} & \cdots & a_{2N} \\
-\vdots & \vdots & \ddots & \vdots \\
-a_{N1} & a_{N2} & \cdots & a_{NN}
-\end{align}
+\
+  \begin{matrix}
+    a_{11} & a_{12} & \cdots & a_{1N} \\
+    a_{21} & a_{22} & \cdots & a_{2N} \\
+    \vdots & \vdots & \ddots & \vdots \\
+    a_{N1} & a_{N2} & \cdots & a_{NN}
+  \end{matrix}
+\
 $$
 
 $a_{ij}$ 代表第 $i$ 個人對於第 $j$ 個人的好感度
