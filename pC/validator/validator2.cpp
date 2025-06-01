@@ -24,9 +24,9 @@ void validate_query(string str) {
 int main(int argc, char* argv[])
 {
 	registerValidation(argc, argv);
-	inf.readInt(1, 20, "n");
+	n=inf.readInt(1, 20, "n");
 	inf.readSpace();
-	inf.readInt(1, 200000, "q");
+	q=inf.readInt(1, 200000, "q");
 	inf.readEoln();
 	for(int i=1;i<=(1<<n);i++)
 	{
