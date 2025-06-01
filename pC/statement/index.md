@@ -2,7 +2,7 @@
 
 \begin{figure}[h]
 \centering
-\includegraphics[width=5in]{pC_picture.png}
+\includegraphics[width=5in]{pC_picture.jpg}
 \caption{}
 \end{figure}
 
