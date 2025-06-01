@@ -32,13 +32,11 @@ int main(int argc, char* argv[])
 	{
 	    	string s = inf.readLine();
     		validate_string(s);
-		inf.readEoln();
 	}
 	for(int i=1;i<=q;i++)
 	{
 		string s = inf.readLine();
     		validate_query(s);
-		inf.readEoln();
 	}
 	inf.readEof();
 	return 0;
