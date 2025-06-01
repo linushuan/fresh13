@@ -13,16 +13,16 @@ int main()
     int K = inf.readInt(1, N, "K"); 
     inf.readEoln();
     for (int i = 0; i < N; i++) {
-        long long l = inf.readLong(1, INF, format("l[%d]", i+1));
+        long long l = inf.readInt(1, INF, format("l[%d]", i+1));
         inf.readSpace();
-        long long r = inf.readLong(l, INF, format("r[%d]", i+1));
+        long long r = inf.readInt(l, INF, format("r[%d]", i+1));
         ensure(l<=r);
         inf.readSpace();
-        long long w = inf.readLong(-INF, INF, format("w[%d]", i+1));
+        long long w = inf.readInt(-INF, INF, format("w[%d]", i+1));
         inf.readEoln();
     }
     for (int i = 0; i < Q; i++) {
-        long long x = inf.readLong(1, INF, format("x[%d]", i+1));
+        long long x = inf.readInt(1, INF, format("x[%d]", i+1));
         if (i + 1 < Q) {
             inf.readSpace();
         }
