@@ -12,7 +12,13 @@ int main(int argc, char* argv[])
 	cout<<m<<' '<<n<<"\n";
 	Polygon poly1 = rndg.convexPolygon(m, minn, minn, maxn, maxn);
 	Polygon poly2 = rndg.convexPolygon(n, minn, minn, maxn, maxn);
-	poly1.print();
-	poly2.print();
+	auto pts = poly1.points();
+	for (auto &p : pts) {
+    		cout << p.x << " " << p.y << "\n";
+	}
+	auto pts1 = poly2.points();
+	for (auto &p : pts) {
+    		cout << p.x << " " << p.y << "\n";
+	}
 	return 0;
 }
