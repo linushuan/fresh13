@@ -16,7 +16,7 @@ int main()
         long long l = inf.readLong(1, INF, format("l[%d]", i+1));
         inf.readSpace();
         long long r = inf.readLong(l, INF, format("r[%d]", i+1));
-        ensure(l<=r)
+        ensure(l<=r);
         inf.readSpace();
         long long w = inf.readLong(-INF, INF, format("w[%d]", i+1));
         inf.readEoln();
