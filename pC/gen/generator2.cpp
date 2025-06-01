@@ -35,11 +35,11 @@ int main(int argc, char* argv[])
 	for(int i=1;i<=(1<<n);i++)
 	{
 		int l=rnd.next(1, 10);
-		cout<<generate_string(l)<<"\n";
+		cout<<generate_string(l)<<endl;
 	}
 	for(int i=1;i<=q;i++)
 	{
-		cout<<ans1(n)<<"\n";
+		cout<<ans1(n)<<endl;
 	}
 	return 0;
 }
