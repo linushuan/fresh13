@@ -34,9 +34,9 @@ Blame 特別得煩惱......。
 按照每一筆詢問輸出答案。
 
 ## 輸入限制
- - $1 \le N \le 2 \cdot 10^5$
- - $1 \le K \le 100$
- - $1 \le Q \le 2 \cdot 10^5$
+ - $1 \le N \le 2500$
+ - $1 \le K \le N$
+ - $1 \le Q \le 10^6$
  - $\vert S \vert = N$
  - $S_i \in \{a-z\}$
  - $1 \le l \le r \le N$

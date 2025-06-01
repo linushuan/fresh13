@@ -3,46 +3,35 @@ manual sample-01.in
 manual sample-02.in
 
 @subtask sneq
-gensneq 8zhqeUOP
-gensneq rln5gBEJ
-gensneq hTCcff32
-gensneq dGcgcyGf
-gensneq qWo3shGA
-gensneq EFooIzHR
-gensneq nM5EucZh
-gensneq NusZRjlC
-gensneq qocKtb3L
-gensneq igfEbmoE
+gensneq 2500 2500 1000000 OW5nvleZ
+gensneq 2500 2499 1000000 cPFQFpQ3
+gensneq 2500 2498 1000000 htGgYFoO
+gensneq 2500 2497 1000000 b0SrNOOq
+gensneq 2500 2496 1000000 Vgm2UAbc
+
+gensneq 2500 1 1000000 FEXqOZ9G
+gensneq 2500 2 1000000 Ed8I9A4e
+gensneq 2500 3 1000000 MsIUF9iC
+gensneq 2500 4 1000000 WytZKJCa
+gensneq 2500 5 1000000 BIDeVMQi
+
+gensneq 2500 1500 1000000 7bZnGWUr
+gensneq 2500 1501 1000000 VFfHbwy6
+gensneq 2500 1502 1000000 KunmIBkw
+gensneq 2500 1503 1000000 j4S2nYTy
+gensneq 2500 1504 1000000 VuRpgSp6
 
 @subtask brute1
-genbrute1 qOsF8Qwj
-genbrute1 N8cjxSPF
-genbrute1 wK8tVBLJ
-genbrute1 k3U2oKWh
-genbrute1 wHyLbciq
-genbrute1 F9DA81AD
-genbrute1 d03lVdEX
-genbrute1 gnyIoezV
-genbrute1 2dMVN1xA
-genbrute1 izQFoKJQ
+gen 100 100 1 ku3GGg5f
+gen 100 99 1 PYzP8cuA
+gen 100 98 1 Qn69ibpO
+gen 100 97 1 9CZbLvfO
+gen 100 96 1 4MNfL5QB
 
-genextrem2 a
-genextrem2 h
-genextrem2 i
-genextrem2 j
-genextrem2 y
-genextrem2 z
-
-genbrute1-2 Cyg8GNPs
-genbrute1-2 mzVp2JFd
-genbrute1-2 mgj3AC0h
-genbrute1-2 cjGZGXOh
-genbrute1-2 22MTPxuV
-genbrute1-2 3NVsGuIa
-genbrute1-2 HNK9sK48
-genbrute1-2 8xv3Wqna
-genbrute1-2 9pJEFF9A
-genbrute1-2 pEKDZsUO
+gen 99 99 1 ik5dlrVn
+gen 98 98 1 ZdZitqIo
+gen 97 97 1 cylvXjad
+gen 96 96 1 2wg3lCLh
 
 manual manual-03.in
 manual manual-04.in
@@ -53,95 +42,71 @@ manual manual-01.in
 manual manual-02.in
 manual manual-03.in
 
-genbrute2 gKhlOk8t
-genbrute2 OQaq6IIF
-genbrute2 0gtbiGuJ
-genbrute2 aI0FiQ6S
-genbrute2 oWVvOXaD
-genbrute2 gxGvq7Jv
-genbrute2 YQoacMBW
-genbrute2 zPWgqZpY
-genbrute2 cIa59FB9
-genbrute2 z9wNsdf8
-
-genextrem3 a
-genextrem3 f
-genextrem3 g
-genextrem3 y
-genextrem3 z
-
-genbrute2extrem a
-genbrute2extrem b
-genbrute2extrem c
-genbrute2extrem k
-genbrute2extrem z
+gen 1000 1000 10 EoXTCtfP
+gen 1000 999 10 ekiBPw4e
+gen 1000 998 10 uMEl3k9Z
+gen 1000 997 10 0HJBGsbu
+gen 1000 996 10 57WbLLEo
 
 @subtask qeq1
 manual manual-04.in
-genqeq1 yfc3dk44
-genqeq1 T9OGvHoY
-genqeq1 cHjAqbz1
-genqeq1 bznYYjVu
-genqeq1 CpUc6lnu
-genqeq1 PlBBgCUJ
-genqeq1 ksaqlpPq
-genqeq1 jYqKbIqI
-genqeq1 soX0mTPZ
-genqeq1 iuSAOtw6
 
-genqeq1-2 jZF8w2hQ
-genqeq1-2 voXLhha8
-genqeq1-2 TV20srwj
-genqeq1-2 uDvFJ3cL
-genqeq1-2 TilkBcGL
-genqeq1-2 uKF72cUF
-genqeq1-2 uH8Bi7xE
-genqeq1-2 2SYfafoc
-genqeq1-2 l7ATPecS
-genqeq1-2 qginFw5i
+gen 2500 2500 1 1khHOnvI
+gen 2500 2499 1 wMObat4E
+gen 2500 2498 1 Jj2h49pv
+gen 2500 2497 1 atvQuNim
+gen 2500 2496 1 Ee4C74k6
 
-genextrem4 a
-genextrem4 f
-genextrem4 g
-genextrem4 y
-genextrem4 z
+genalleq 2500 2500 o 1 B3L7QeMf
+genalleq 2500 2499 h 1 KIt67Xlj
+genalleq 2500 2498 r 1 7XPvScRC
+genalleq 2500 2497 w 1 abPPynff
+genalleq 2500 2496 d 1 56dMkwgN
+
 
 @subtask brute3
-manual manual-04.in
-genbrute3 TUKyFl5j
-genbrute3 O7vl5H9q
-genbrute3 TvAKhQMU
-genbrute3 5JYvzVox
-genbrute3 vo74VsGs
-genbrute3 PL2HyV6h
-genbrute3 tAJ3Y6Q3
-genbrute3 YtZSSmc0
-genbrute3 TN4DUbin
-genbrute3 9qbfb54G
+gen 500 500 1000000 z0NHVHD1
+gen 500 499 1000000 C1mr1eaL
+gen 500 498 1000000 tmkVcDSl
+gen 500 497 1000000 rY79kiiq
+gen 500 496 1000000 Bahm9yth
 
-genbrute3extrem a
-genbrute3extrem b
-genbrute3extrem x
-genbrute3extrem y
-genbrute3extrem z
+genalleq 500 500 n 1000000 TOc7go4T
+genalleq 500 499 i 1000000 5pvkyIhK
+genalleq 500 498 g 1000000 ke7lMIuZ
+genalleq 500 497 g 1000000 i6Db6qSp
+genalleq 500 496 a 1000000 lsHvEZ76
 
 @subtask full
-gen AmRPojSv
-gen d6DfEztv
-gen Ko7LSH7n
-gen tCh9CoKk
-gen 5CSAy1CH
-gen XSXGGMGw
-gen lxe5izqy
-gen TN2ro4GM
-gen tVlr8uoH
-gen dbWSkziF
+gen 2500 2500 1000000 hEko4MLw
+gen 2500 2499 1000000 eAuq72ih
+gen 2500 2498 1000000 4adfzPXq
+gen 2500 2497 1000000 bIb2BZCS
+gen 2500 2496 1000000 66YRE9CV
 
-genextrem a
-genextrem b
-genextrem c
-genextrem l
-genextrem t
-genextrem z
+gen 2500 1 1000000 tC8EreFm
+gen 2500 2 1000000 M3kpYaMC
+gen 2500 3 1000000 KkRMRp5t
+gen 2500 4 1000000 cYipX3n1
+gen 2500 5 1000000 N34EyJu9
+
+gen 2500 1500 1000000 UNZGSoNo
+gen 2500 1501 1000000 nQHdlAvg
+gen 2500 1502 1000000 x1hiZJF8
+gen 2500 1503 1000000 j9GJeXLR
+gen 2500 1504 1000000 gTbRJk5x
+
+genalleq 2500 2500 g 1000000 gBP3W8hh
+genalleq 2500 2499 d 1000000 ctoqoJX5
+genalleq 2500 2498 w 1000000 g16zrAh4
+genalleq 2500 2497 h 1000000 9f9CypdD
+genalleq 2500 2496 n 1000000 jy4z5zEB
+
+gensneq 2500 2500 1000000 HGlUr0gV
+gensneq 2500 2499 1000000 Ys5TLwF9
+gensneq 2500 2498 1000000 BYhcMFrQ
+gensneq 2500 2497 1000000 K2EO0oRV
+gensneq 2500 2496 1000000 VY8nOIfL
+
 
 

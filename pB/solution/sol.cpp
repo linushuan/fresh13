@@ -41,10 +41,8 @@ signed main() {
 	}
 	BIT bit(t.size());
 	for(int i = t.size()-2; i >= 1; i-=2) {
-		for(int j = i; j <= min((int)t.size()-1, i+k-1); j++) {
-			if(j-Z[j] < i)
-				bit.upd(j*2-i, 1);
-		}
+		for(int j = i; j <= min((int)t.size()-1, i+k-1); j++) if(j-Z[j] < i)
+			bit.upd(j*2-i, 1);
 		for(auto &[a, b] : v[i]) ans[b] = bit.qry(a);
 	}
 	for(int i = 0; i < q; i++) cout << ans[i] << '\n';

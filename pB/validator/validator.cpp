@@ -1,13 +1,13 @@
 #include "testlib.h"
 #include <bits/stdc++.h>
 using namespace std;
-const int MAXN = 2e5;
-const int MAXQ = 2e5;
+const int MAXN = 2500;
+const int MAXQ = 1e6;
 int main(int argc, char* argv[]) {
 	registerValidation(argc, argv);
 	int n = inf.readInt(1, MAXN, "n");
 	inf.readSpace();
-	inf.readInt(1, 100, "k");
+	inf.readInt(1, n, "k");
 	inf.readEoln();
 	string s = inf.readString();
 	for(auto &d : s) ensure(islower(d));

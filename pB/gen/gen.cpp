@@ -3,13 +3,13 @@
 using namespace std;
 signed main(int argc, char* argv[]) {
 	registerGen(argc, argv, 1);
-	int n = rnd.next(100000, 200000);
-	int k = rnd.next(1, 100);
+	int n = atoi(argv[1]);
+	int k = atoi(argv[2]);
 	cout << n << ' ' << k << '\n';
 	for(int i = 0; i < n; i++)
-		cout << char('a' + rnd.next(0, 25));
+		cout << char('a' + rnd.next(5, 8));
 	cout << '\n';
-	int q = rnd.next(100000, 200000);
+	int q = atoi(argv[3]);
 	cout << q << '\n';
 	while(q--) {
 		int l = rnd.next(1, n);
