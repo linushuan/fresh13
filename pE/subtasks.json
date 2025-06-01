@@ -18,7 +18,7 @@
         "n2": {
             "index": 2,
             "score": 0,
-            "text": "$n \\le 2000$",
+            "text": "$n \\le 5000$",
             "validators": ["val-n2.cpp"]
         },
         "full": {
