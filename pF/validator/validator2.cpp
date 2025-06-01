@@ -5,7 +5,7 @@ int n, q;
 int main(int argc, char* argv[])
 {
 	registerValidation(argc, argv);
-	inf.readInt(1, 1, "q");
+	q=inf.readInt(1, 1, "q");
 	inf.readEoln();
 	for(int i=1;i<=q;i++)
 	{
