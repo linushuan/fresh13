@@ -3,65 +3,99 @@ manual sample-01.in
 manual sample-02.in
 
 @subtask brute1
-gen 2000 1 2000 qKgK4le7
-gen 2000 2 2000 d0BV7lW4
-gen 2000 3 2000 repLDGA5
-gen 2000 4 2000 JW42NVKG
-gen 2000 5 2000 wnLEPdJ4
+gen 10 1 10 qKgK4le7
+gen 10 2 10 d0BV7lW4
+gen 10 3 10 repLDGA5
+gen 10 4 10 JW42NVKG
+gen 10 5 10 wnLEPdJ4
 
-genallqry 2000 1 2000 aMwyVkoH
-genallqry 2000 2 2000 j7yD4FJ3
-genallqry 2000 3 2000 Ldk3G3aG
-genallqry 2000 4 2000 7LBAPwqk
-genallqry 2000 5 2000 2fDjDWDc
+genallqry 10 1 10 aMwyVkoH
+genallqry 10 2 10 j7yD4FJ3
+genallqry 10 3 10 Ldk3G3aG
+genallqry 10 4 10 7LBAPwqk
+genallqry 10 5 10 2fDjDWDc
+
+genextrem 10 1 10 PpbjXD2x
+genextrem 10 2 10 tl5MU2DE
+genextrem 10 3 10 aYtqpBOs
+genextrem 10 4 10 mMdSSvtH
+genextrem 10 5 10 SChinQqj
 
 @subtask brute2
-genallqry 100000 1 1 hFSm9usn
-genallqry 100000 2 1 gSQkLJpQ
-genallqry 100000 3 1 h425UOxT
-genallqry 100000 4 1 pneHZa5Z
-genallqry 100000 5 1 huXkRlSf
+genallqry 50000 1 1 hFSm9usn
+genallqry 50000 2 1 gSQkLJpQ
+genallqry 50000 3 1 h425UOxT
+genallqry 50000 4 1 pneHZa5Z
+genallqry 50000 5 1 huXkRlSf
 
-genallqry 100000 1 1 9M7u4jZ0
-genallqry 100000 2 1 PjJYz1XB
-genallqry 100000 3 1 JcfD3Oex
-genallqry 100000 4 1 hfqFvV7z
-genallqry 100000 5 1 wStYxecb
+genallqry 50000 1 1 9M7u4jZ0
+genallqry 50000 2 1 PjJYz1XB
+genallqry 50000 3 1 JcfD3Oex
+genallqry 50000 4 1 hfqFvV7z
+genallqry 50000 5 1 wStYxecb
 
 @subtask brute3
-genallqry 100000 1 100000 YBXd5TkU
-genallqry 100000 2 100000 6nE5oPUY
-genallqry 100000 3 100000 8DqSajLK
-genallqry 100000 4 100000 LY9nXCr1
-genallqry 100000 5 100000 sxWf7UsB
+genallqry 50000 1 50000 YBXd5TkU
+genallqry 50000 2 50000 6nE5oPUY
+genallqry 50000 3 50000 8DqSajLK
+genallqry 50000 4 50000 LY9nXCr1
+genallqry 50000 5 50000 sxWf7UsB
+
+genallqry 50000 1 50000 Arc7xXtO
+genallqry 50000 2 50000 mzHfZ8A3
+genallqry 50000 3 50000 nEdnml3J
+genallqry 50000 4 50000 ndF9viqD
+genallqry 50000 5 50000 yDuUxf4A
+genallqry 50000 6 50000 ZUbpSDQU
+genallqry 50000 6 50000 nLMKO8g5
 
 @subtask brute4
-gen 50000 1 50000 SiLIMvda
-gen 50000 2 50000 EIoicNsT
-gen 50000 3 50000 PgZ8EXO5
-gen 50000 4 50000 Fx5Ip2YY
-gen 50000 5 50000 Ru76oGGC
+gen 10000 1 10000 SiLIMvda
+gen 10000 2 10000 EIoicNsT
+gen 10000 3 10000 PgZ8EXO5
+gen 10000 4 10000 Fx5Ip2YY
+gen 10000 5 10000 Ru76oGGC
 
-genallqry 50000 1 50000 6tNdafBe
-genallqry 50000 2 50000 vJGABcBZ
-genallqry 50000 3 50000 0DANIezF
-genallqry 50000 4 50000 2wq8z0kw
-genallqry 50000 5 50000 srZzGmC0
+genallqry 10000 1 10000 6tNdafBe
+genallqry 10000 2 10000 vJGABcBZ
+genallqry 10000 3 10000 0DANIezF
+genallqry 10000 4 10000 2wq8z0kw
+genallqry 10000 5 10000 srZzGmC0
 
+genextrem 10000 1 10000 zxQ45WeS
+genextrem 10000 2 10000 wYdv6ebJ
+genextrem 10000 3 10000 2ZwOD3np
+genextrem 10000 4 10000 TzcZmy34
+genextrem 10000 5 10000 44xUejA4
 
 @subtask full
-gen 100000 1 100000 o4x0OkHa
-gen 100000 2 100000 jsaYX9SF
-gen 100000 3 100000 NEVd8vZL
-gen 100000 4 100000 3zYmsLGR
-gen 100000 5 100000 kfs896M8
+gen 50000 1 50000 o4x0OkHa
+gen 50000 2 50000 jsaYX9SF
+gen 50000 3 50000 NEVd8vZL
+gen 50000 4 50000 3zYmsLGR
+gen 50000 5 50000 kfs896M8
 
-genallqry 100000 1 100000 4jep70eG
-genallqry 100000 2 100000 oCMBVW1r
-genallqry 100000 3 100000 y9oRX5PP
-genallqry 100000 4 100000 aPQ458V9
-genallqry 100000 5 100000 Pi7PQYAK
+genallqry 50000 1 50000 4jep70eG
+genallqry 50000 2 50000 oCMBVW1r
+genallqry 50000 3 50000 y9oRX5PP
+genallqry 50000 4 50000 aPQ458V9
+genallqry 50000 5 50000 Pi7PQYAK
 
+genextrem 50000 1 50000 pF925cAB
+genextrem 50000 2 50000 5jZB6PlK
+genextrem 50000 3 50000 hApzKE4K
+genextrem 50000 4 50000 WAgK11dD
+genextrem 50000 5 50000 zG6DM80v
 
+genallqry 50000 6 50000 NMmoIQRF
+genallqry 50000 6 50000 cFDfvwrr
+genallqry 50000 6 50000 dQBqJUrG
+genallqry 50000 6 50000 WMCvwUU7
+genallqry 50000 6 50000 UnaRqZn4
+genallqry 50000 6 50000 AdH6dtwz
+genallqry 50000 6 50000 0kbZNhG5
+genallqry 50000 6 50000 OmmGRkUI
+genallqry 50000 6 50000 hbjCZefV
+genallqry 50000 6 50000 91VUztSx
 
 

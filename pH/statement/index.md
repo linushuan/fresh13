@@ -58,7 +58,7 @@ Blame 顯然是聽不懂以上很像廢話的廢話，所以 Blame 經過簡單�
 根據每次操作二的詢問輸出答案
 
 ## 輸入限制
- - $1 \le N, Q \le 10^5$
+ - $1 \le N, Q \le 5 \cdot 10^4$
  - $1 \le M \le$ \textcolor{red}{$5$}
  - $\vert a_i, \alpha_{i-j}, \beta_{i} \vert \le 10^3 (1 \le i, j \le N)$
  - $\vert A, B \vert \le 10^3$

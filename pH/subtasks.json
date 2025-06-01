@@ -12,7 +12,7 @@
         "brute1": {
             "index": 1,
             "score": 0,
-            "text": "$1 \\le N \\le 2000, 1 \\le Q \\le 2000$",
+            "text": "$1 \\le N, Q \\le 10$",
             "validators": ["val-brute1.cpp"]
         },
         "brute2": {
@@ -30,7 +30,7 @@
         "brute4": {
             "index": 4,
             "score": 0,
-            "text": "$1 \\le N, Q \\le 5 \\cdot 10^4$",
+            "text": "$1 \\le N, Q \\le 1 \\cdot 10^4$",
             "validators": ["val-brute4.cpp"]
         },
         "full": {
