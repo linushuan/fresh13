@@ -43,13 +43,14 @@ signed main()
 	cin.tie(0);
 	bool ans=0;
 	int m, n;
-	cin>>m>>n;
+	cin>>m;
 	for(int i=0;i<m;i++)
 	{
 		int x, y;
 		cin>>x>>y;
 		p1.push_back(make_pair(x, y));
 	}
+	cin>>n;
 	for(int i=0;i<n;i++)
 	{
 		int x, y;
