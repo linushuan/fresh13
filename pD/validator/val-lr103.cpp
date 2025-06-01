@@ -10,7 +10,7 @@ int main()
     registerValidation();
     int N = inf.readInt(1, MAX_N, "N");
     inf.readSpace();
-    int Q = inf.readInt(1, 1 , "Q");
+    int Q = inf.readInt(1, MAX_N , "Q");
     inf.readSpace();
     int K = inf.readInt(1, N, "K"); 
     inf.readEoln();
