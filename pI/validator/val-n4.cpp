@@ -9,7 +9,7 @@ int main() {
     inf.readEoln();
     for (int i = 0; i < N; i++) {
         for (int j = 0; j < N; j++) {
-            int t = inf.readInt(-INF, INF, format("a[%d][%d]", i+1, j+1));
+            int t = inf.readInt(1, INF, format("a[%d][%d]", i+1, j+1));
             if (i == j) {
                 ensure(t == 0);
             }
