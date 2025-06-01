@@ -2,6 +2,7 @@
 # TODO
 @subtask samples
 manual sample-1.in
+manual sample-2.in
 
 @subtask 1
 generator1 F2OOUzDn
