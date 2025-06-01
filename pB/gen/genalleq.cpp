@@ -6,7 +6,7 @@ signed main(int argc, char* argv[]) {
 	int n = atoi(argv[1]);
 	int k = atoi(argv[2]);
 	cout << n << ' ' << k << '\n';
-	cout << string(n, argv[3][3]) << '\n';
+	cout << string(n, argv[3][0]) << '\n';
 	int q = atoi(argv[4]);
 	cout << q << '\n';
 	while(q--) {
