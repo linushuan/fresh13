@@ -21,11 +21,11 @@ int main() {
         inf.readEoln();
     }
     inf.readEof();
-    set<int> vis;
+    set<int> q;
     for(int i=0;i<N;i++){
         int t = inf.readInt(1,N,"t");
         inf.readSpace();
-        vis.insert(t);
+        q.insert(t);
     }
-    ensure((int)vis.size()==N);
+    ensure((int)q.size()==N);
 }
