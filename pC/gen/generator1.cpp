@@ -30,15 +30,15 @@ int main(int argc, char* argv[])
 {
 	registerGen(argc, argv, 1);
 	int q=rnd.next(1, 200000);
-	cout<<1<<' '<<q<<"\n";
+	cout<<1<<' '<<q<<endl;
 	for(int i=1;i<=2;i++)
 	{
 		int n=rnd.next(1, 10);
-		cout<<generate_string(n)<<"\n";
+		cout<<generate_string(n)<<endl;
 	}
 	for(int i=1;i<=q;i++)
 	{
-		cout<<ans1(1)<<"\n";
+		cout<<ans1(1)<<endl;
 	}
 	return 0;
 }
