@@ -10,8 +10,10 @@ int main(int argc, char* argv[])
 	for(int i=1;i<=q;i++)
 	{
 	    inf.readInt(1, 1000000000);
-    	inf.readEof();
+		inf.readEoln();
+    	
 	}
+	inf.readEof();
 	return 0;
 }
 
