@@ -17,7 +17,6 @@ int main() {
         }
         inf.readEoln();
     }
-    inf.readEof();
     set<int> vis;
     for(int i=0;i<N;i++){
         int t = inf.readInt(1,N,"t");
