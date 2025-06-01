@@ -42,11 +42,15 @@
 ## 範例輸出 1
 \testfile{0-01.out}
 
+## 範例解釋 1
+
 \begin{figure}[h]
 \centering
 \includegraphics[width=5in]{pA_sample.jpg}
 \caption{範例1的情形}
 \end{figure}
+
+\clearpage
 
 ## 範例輸入 2
 \testfile{0-02.in}
