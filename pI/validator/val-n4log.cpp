@@ -25,4 +25,6 @@ int main() {
         vis.insert(t);
     }
     ensure((int)vis.size()==N);
+    inf.readEoln();
+    inf.readEof();
 }
