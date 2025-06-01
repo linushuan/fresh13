@@ -37,7 +37,7 @@ $b_i$ 為第 $i$ 次跑走的人
 
  - $a_{ii}=0 (1 \le i \le N)$
 
- - $\vert a_{ij} \vert \le 10^9$
+ - $1\le a_{ij} \le 10^9$
 
 ## 子任務
 \subtasks
