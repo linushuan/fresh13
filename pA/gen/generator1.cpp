@@ -11,7 +11,7 @@ int main(int argc, char* argv[])
 	//int n=rnd.next(3, num);
 	Polygon poly1 = rndg.convexPolygon(m, minn, minn, maxn, maxn);
 	Polygon poly2 = rndg.convexPolygon(n, minn, minn, maxn, maxn);
-	poly1.printN();
-	poly2.printN();
+	cout<<poly1.printN()<<endl;
+	cout<<poly2.printN()<<endl;
 	return 0;
 }
