@@ -6,7 +6,7 @@ static const int INF = 1000000000;
 int main(int argc, char* argv[]) 
 {
     registerGen(argc, argv, 1);
-    int n = rnd.next(1,100);
+    int n = rnd.next(100,200);
     cout << n << '\n';
     for (int i = 1; i <= n; i++) {
         for (int j = 1; j <= n; j++) {
