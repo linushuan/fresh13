@@ -5,7 +5,7 @@ static const int INF = 1000000000;
 
 int main() {
     registerValidation();
-    int N = inf.readInt(1, 100, "N");
+    int N = inf.readInt(100, 200, "N");
     inf.readEoln();
     for (int i = 0; i < N; i++) {
         for (int j = 0; j < N; j++) {
