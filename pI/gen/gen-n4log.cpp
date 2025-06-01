@@ -20,7 +20,7 @@ int main(int argc, char* argv[])
     for(int i=1;i<=n;i++) q[i]=i;
     for(int i=0;i<10000;i++){
         int a=rnd.next(1,n),b=rnd.next(1,n);
-        if(a!=b) swap(a[q],q[b]);
+        if(a!=b) swap(q[a],q[b]);
     }
     for(int i=1;i<=n;i++){
         cout<<q[i]<<' ';
