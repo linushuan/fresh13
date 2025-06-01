@@ -5,6 +5,8 @@ manual sample-1.in
 manual sample-2.in
 
 @subtask 1
+manual task1-1.in
+manual task1-2.in
 generator1 Z6zueAVr
 generator1 44QJ5xEE
 generator1 VwRBzf9K
