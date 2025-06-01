@@ -12,12 +12,12 @@
         "1": {
             "index": 1,
             "score": 0,
-            "text": "$n1 \\leq 10^6$",
+            "text": "$n \\leq 10^6$",
             "validators": ["validator1.cpp"]
         },
         "2": {
             "index": 2,
-            "score": 100,
+            "score": 0,
             "text": "$q=1$",
             "validators": ["validator2.cpp"]
         },
