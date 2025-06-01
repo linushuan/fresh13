@@ -14,7 +14,7 @@ int main(int argc, char* argv[])
     for (int i = 0; i < n; i++) {
         int l = rnd.next(1, INF);                    // 1 ≤ l_i ≤ 10^3
         int r = rnd.next(l, INF);                    // l_i ≤ r_i ≤ 10^3
-        int w = rnd.next(-INF, INF);                 // |w_i| ≤ 10^9
+        int w = rnd.next(-1000000000, 1000000000);                 // |w_i| ≤ 10^9
         cout << l << " " << r << " " << w << "\n";
     }
     for (int i = 0; i < q; i++) {
