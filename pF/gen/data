@@ -1,8 +1,73 @@
 # see https://github.com/ioi-2017/tps/blob/master/docs/README.md#gendata
 # TODO
 @subtask samples
-manual example-1.in
+manual sample-1.in
 
-@subtask full
-gen	20
-gen	30
+@subtask 1
+
+generator1 X9siYx2B
+generator1 RPznN3hR
+generator1 LMORp1a1
+generator1 2ckpNxZO
+generator1 heD2oz82
+generator1 LISWykgQ
+generator1 N8l6LWPH
+generator1 EGkcHfbt
+generator1 lx4T1wfX
+generator1 bqfgxLEX
+generator1 QJdrFVCv
+generator1 qKfleeq2
+generator1 wu2uqTU8
+generator1 GC3XI1gI
+generator1 uansAMbZ
+generator1 Qf8VkpTk
+generator1 GC2z4sDB
+generator1 XokraYNp
+generator1 S0TTXDTD
+generator1 IaMzThPB
+
+@subtask 2
+
+generator2 y7DRPeLR
+generator2 kmB9WPNb
+generator2 jpk8Na8p
+generator2 zb6bVW3Q
+generator2 vkpWsGmB
+generator2 9caff5jF
+generator2 CgPbQGWG
+generator2 qi3J5FHp
+generator2 T79v5CxP
+generator2 WwS2JpUf
+generator2 2KvhdEPc
+generator2 YJ0PLEFa
+generator2 BQoOQUGb
+generator2 HkZJt2hK
+generator2 PrsPAQye
+generator2 VLaMIyW3
+generator2 nFFFxknS
+generator2 RG4QAY5c
+generator2 RAAc3DfK
+generator2 83dFQ3ps
+
+@subtask 3
+
+generator3 pChNy5rn
+generator3 NrsQg5Og
+generator3 IkPafNGJ
+generator3 2f87Ozrv
+generator3 AxmZgw4H
+generator3 Ei9CdCAx
+generator3 EzraymXm
+generator3 65r9LEw6
+generator3 hA1ahtGb
+generator3 ZvR53Iv6
+generator3 kYzIyILb
+generator3 JsSiReLw
+generator3 yKgvSsKf
+generator3 IxthfSo0
+generator3 pF0rKvcB
+generator3 By9nbZ6G
+generator3 iyiLWtqC
+generator3 6jKxD78D
+generator3 MknDt1HF
+generator3 hq38Ncwd
