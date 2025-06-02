@@ -11,6 +11,10 @@ gen-qeq1  S7t8U9v0
 gen-qeq1  w1X2y3Z4
 gen-qeq1  a5B6c7D8
 gen-qeq1  E9f0G1h2
+manual manual-qeq1-01.in
+manual manual-qeq1-02.in
+manual manual-qeq1-03.in
+manual manual-qeq1-04.in
 
 @subtask keq1
 gen-keq1  A1b2C3d4
@@ -23,6 +27,11 @@ gen-keq1  Y5z6A7b8
 gen-keq1  C9d0E1f2
 gen-keq1  G3h4I5j6
 gen-keq1  K7l8M9n0
+manual manual-keq1-01.in
+manual manual-keq1-02.in
+manual manual-keq1-03.in
+manual manual-keq1-04.in
+manual manual-keq1-05.in
 
 @subtask lr103
 gen-lr103  B1c2D3e4
@@ -34,6 +43,15 @@ gen-lr103  v1W2x3Y4
 gen-lr103  Z5a6B7c8
 gen-lr103  D9e0F1g2
 gen-lr103  Z7a8B9c0
+manual manual-qeq1-01.in
+manual manual-qeq1-02.in
+manual manual-qeq1-03.in
+manual manual-qeq1-04.in
+manual manual-keq1-01.in
+manual manual-keq1-02.in
+manual manual-keq1-03.in
+manual manual-keq1-04.in
+manual manual-keq1-05.in
 
 @subtask full
 gen       D1e2F3g4
@@ -45,3 +63,13 @@ gen       x1Y2z3A4
 gen       b5C6d7E8
 gen       F9g0H1i2
 gen       J3k4L5m6
+manual manual-qeq1-01.in
+manual manual-qeq1-02.in
+manual manual-qeq1-03.in
+manual manual-qeq1-04.in
+manual manual-keq1-01.in
+manual manual-keq1-02.in
+manual manual-keq1-03.in
+manual manual-keq1-04.in
+manual manual-keq1-05.in
+
