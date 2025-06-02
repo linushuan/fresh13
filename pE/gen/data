@@ -14,6 +14,7 @@ gen-n3 E9f0G1h2
 gen-n3 I3j4K5l6
 gen-n3 M7n8O9p0
 manual manual-01.in
+manual manual-04.in
 
 @subtask n2
 gen-n2 B1c2D3e4
@@ -27,6 +28,7 @@ gen-n2 D9e0F1g2
 gen-n2 H3i4J5k6
 gen-n2 L7m8N9o0
 manual manual-02.in
+manual manual-05.in
 
 @subtask full
 gen  Q1r2S3t4
@@ -40,4 +42,5 @@ gen  S9t0U1v2
 gen  w3X4y5Z6
 gen  a7B8c9D0
 manual manual-03.in
+manual manual-06.in
 
