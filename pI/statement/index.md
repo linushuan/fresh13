@@ -1,10 +1,10 @@
 # 電機社的殞落
 
-<!-- \begin{figure}[h]
+\begin{figure}[h]
 \centering
-\includegraphics[width=2in]{TODO.jpg}
-\caption{TODO: 圖片說明}
-\end{figure} -->
+\includegraphics[width=5in]{TODO.jpg}
+\caption{被stab的圖片}
+\end{figure}
 
 電機社是個小巧的社團，一開始，有 $N$ 個人，每兩個會有"關係度"，而"好感度"則是所有路徑上關係度總和最小的(即最短路徑)。然而電機社的社員一個個背刺，跑來資訊社，每次都有一個人跑走
 ，請幫電機社的人計算每次跑走的人，他離開之前所有人的兩兩"好感度"的總和
