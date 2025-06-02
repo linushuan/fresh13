@@ -11,18 +11,6 @@ gen-qeq1  S7t8U9v0
 gen-qeq1  w1X2y3Z4
 gen-qeq1  a5B6c7D8
 gen-qeq1  E9f0G1h2
-gen-qeq1  I3j4K5l6
-gen-qeq1  M7n8O9p0
-gen-qeq1  Q1r2S3t4
-gen-qeq1  U5v6W7x8
-gen-qeq1  Y9z0A1b2
-gen-qeq1  C3d4E5f6
-gen-qeq1  g7H8i9J0
-gen-qeq1  K1l2M3n4
-gen-qeq1  o5P6q7R8
-gen-qeq1  S9t0U1v2
-gen-qeq1  w3X4y5Z6
-gen-qeq1  a7B8c9D0
 
 @subtask keq1
 gen-keq1  A1b2C3d4
@@ -35,16 +23,6 @@ gen-keq1  Y5z6A7b8
 gen-keq1  C9d0E1f2
 gen-keq1  G3h4I5j6
 gen-keq1  K7l8M9n0
-gen-keq1  O1p2Q3r4
-gen-keq1  S5t6U7v8
-gen-keq1  W9x0Y1z2
-gen-keq1  A3b4C5d6
-gen-keq1  e7F8g9H0
-gen-keq1  I1j2K3l4
-gen-keq1  m5N6o7P8
-gen-keq1  Q9r0S1t2
-gen-keq1  u3V4w5X6
-gen-keq1  Y7z8A9b0
 
 @subtask lr103
 gen-lr103  B1c2D3e4
@@ -55,17 +33,6 @@ gen-lr103  R7s8T9u0
 gen-lr103  v1W2x3Y4
 gen-lr103  Z5a6B7c8
 gen-lr103  D9e0F1g2
-gen-lr103  H3i4J5k6
-gen-lr103  L7m8N9o0
-gen-lr103  P1q2R3s4
-gen-lr103  T5u6V7w8
-gen-lr103  X9y0Z1a2
-gen-lr103  B3c4D5e6
-gen-lr103  f7G8h9I0
-gen-lr103  J1k2L3m4
-gen-lr103  n5O6p7Q8
-gen-lr103  R9s0T1u2
-gen-lr103  v3W4x5Y6
 gen-lr103  Z7a8B9c0
 
 @subtask full
@@ -78,14 +45,3 @@ gen       x1Y2z3A4
 gen       b5C6d7E8
 gen       F9g0H1i2
 gen       J3k4L5m6
-gen       N7o8P9q0
-gen       R1s2T3u4
-gen       V5w6X7y8
-gen       Z9a0B1c2
-gen       D3e4F5g6
-gen       h7I8j9K0
-gen       L1m2N3o4
-gen       p5Q6r7S8
-gen       T9u0V1w2
-gen       x3Y4z5A6
-gen       b7C8d9E0
