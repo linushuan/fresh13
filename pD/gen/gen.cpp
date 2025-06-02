@@ -7,8 +7,8 @@ static const int INF = 1000000000;
 int main(int argc, char* argv[]) 
 {
     registerGen(argc, argv, 1);
-    int n    = rnd.next(1, 100000); 
-    int q    = rnd.next(1, 100000);    // 1 ≤ Q ≤ 10^5
+    int n    = rnd.next(100000, 100000); 
+    int q    = rnd.next(100000, 100000);    // 1 ≤ Q ≤ 10^5
     int k    = rnd.next(1, n);         // 1 ≤ K ≤ N
     cout << n << " " << q << " " << k << "\n";
     for (int i = 0; i < n; i++) {
