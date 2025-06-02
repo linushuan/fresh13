@@ -1,6 +1,6 @@
 {
     "global_validators": [
-        "validator3.cpp"
+        "validator4.cpp"
     ],
     "subtasks": {
         "samples": {
@@ -23,6 +23,12 @@
         },
         "3": {
             "index": 3,
+            "score": 0,
+            "text": "$q \\leq 200$",
+            "validators": ["validator3.cpp"]
+        },
+        "4": {
+            "index": 4,
             "score": 100,
             "text": "無額外限制",
             "validators": []
