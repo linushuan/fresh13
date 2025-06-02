@@ -1,40 +1,27 @@
-#include<bits/stdc++.h>
+#include <bits/stdc++.h>
 using namespace std;
-vector<int> v;
-int main()
-{
-	ios_base::sync_with_stdio(0);
-	cin.tie(0);
-	for(int i=1;i<=1000;i++)
-	{
-		v.push_back(i*i*i);
-	}
-	int q;
-	cin>>q;
-	for(int i=1;i<=q;i++)
-	{
-		int n;
-		cin>>n;
-		int k=cbrt(n);
-		bool ans=0;
-		for(int j=1;j<=k;j++)
-		{
-			if(ans) break;
-			int num=n-j*j*j;
-			int l=0, r=999;
-			while(l<=r)
-			{
-				if(v[l]+v[r]==num)
-				{
-					cout<<j<<' '<<l+1<<' '<<r+1<<endl;
-					ans=1;
-					break;
-				}
-				else if(v[l]+v[r]<num) l++;
-				else r--;
-			}
-		}
-		if(ans==0) cout<<-1<<endl;
-	}
-	return 0;
+#pragma GCC optimize("Ofast")
+#define ll long long
+#define int ll
+signed main() {
+    ios::sync_with_stdio(false), cin.tie(0);
+    int q; cin >> q;
+    map<int, pair<int, int> > mp;
+    for(int i = 1; i <= (int)(1e3); i++)
+        for(int j = 1; j <= (int)(1e3); j++)
+            mp[i*i*i + j*j*j] = {i, j};
+    while(q--) {
+        long long n; cin >> n;
+        bool ok = false;
+        for(int i = 1; i <= (int)(1e3); i++) {
+            auto lb = mp.lower_bound(n-i*i*i);
+            if(lb->first + i*i*i == n) {
+                ok = true;
+                cout << lb->second.first << ' ' << lb->second.second << ' ' << i << '\n';
+                break;
+            }
+        }
+        if(!ok) cout << "-1\n";
+    }
+    
 }
