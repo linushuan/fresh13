@@ -11,25 +11,25 @@
         },
         "1": {
             "index": 1,
-            "score": 0,
+            "score": 17,
             "text": "$n \\leq 10^6$",
             "validators": ["validator1.cpp"]
         },
         "2": {
             "index": 2,
-            "score": 0,
+            "score": 8,
             "text": "$q=1$",
             "validators": ["validator2.cpp"]
         },
         "3": {
             "index": 3,
-            "score": 0,
+            "score": 24,
             "text": "$q \\leq 200$",
             "validators": ["validator3.cpp"]
         },
         "4": {
             "index": 4,
-            "score": 100,
+            "score": 51,
             "text": "無額外限制",
             "validators": []
         }

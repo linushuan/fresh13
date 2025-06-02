@@ -11,25 +11,25 @@
         },
         "qeq1": {
             "index": 1,
-            "score": 0,
+            "score": 7,
             "text": "$q = 1$",
             "validators": ["val-qeq1.cpp"]
         },
         "keq1": {
             "index": 2,
-            "score": 0,
+            "score": 26,
             "text": "$k = 1$",
             "validators": ["val-keq1.cpp"]
         },
         "lr103": {
             "index": 3,
-            "score": 0,
+            "score": 27,
             "text": "$1 \\le l \\le r \\le 10^3$",
             "validators": ["val-lr103.cpp"]
         },
         "full": {
             "index": 4,
-            "score": 100,
+            "score": 40,
             "text": "無額外限制",
             "validators": []
         }

@@ -11,37 +11,37 @@
         },
         "sneq": {
             "index": 1,
-            "score": 0,
+            "score": 3,
             "text": "$S_i \\neq S_{i+1} \\neq S_{i+2}, (1 \\le i \\le N-2)$",
             "validators": ["val-sneq.cpp"]
         },
         "brute1": {
             "index": 2,
-            "score": 0,
+            "score": 10,
             "text": "$Q = 1, 1 \\le N \\le 10^2$",
             "validators": ["val-brute1.cpp"]
         },
         "brute2": {
             "index": 3,
-            "score": 0,
+            "score": 5,
             "text": "$1 \\le Q \\le 10, 1 \\le N \\le 10^3$",
             "validators": ["val-brute2.cpp"]
         },
         "qeq1": {
             "index": 4,
-            "score": 0,
+            "score": 24,
             "text": "$Q = 1$",
             "validators": ["val-qeq1.cpp"]
         },
         "brute3": {
             "index": 5,
-            "score": 0,
+            "score": 21,
             "text": "$1 \\le N \\le 500$",
             "validators": ["val-brute3.cpp"]
         },
         "full": {
             "index": 6,
-            "score": 100,
+            "score": 37,
             "text": "無額外限制",
             "validators": []
         }

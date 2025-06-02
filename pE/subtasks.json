@@ -11,19 +11,19 @@
         },
         "n3": {
             "index": 1,
-            "score": 0,
+            "score": 13,
             "text": "$n \\le 100$",
             "validators": ["val-n3.cpp"]
         },
         "n2": {
             "index": 2,
-            "score": 0,
+            "score": 23,
             "text": "$n \\le 5000$",
             "validators": ["val-n2.cpp"]
         },
         "full": {
             "index": 3,
-            "score": 100,
+            "score": 64,
             "text": "無額外限制",
             "validators": []
         }

@@ -11,31 +11,31 @@
         },
         "brute1": {
             "index": 1,
-            "score": 0,
+            "score": 13,
             "text": "$1 \\le N, Q \\le 10$",
             "validators": ["val-brute1.cpp"]
         },
         "brute2": {
             "index": 2,
-            "score": 0,
+            "score": 15,
             "text": "$Q = 1$",
             "validators": ["val-brute2.cpp"]
         },
         "brute3": {
             "index": 3,
-            "score": 0,
+            "score": 19,
             "text": "Blame 不會有心意轉變的想法",
             "validators": ["val-brute3.cpp"]
         },
         "brute4": {
             "index": 4,
-            "score": 0,
-            "text": "$1 \\le N, Q \\le 1 \\cdot 10^4$",
+            "score": 26,
+            "text": "$1 \\le N, Q \\le 10^4$",
             "validators": ["val-brute4.cpp"]
         },
         "full": {
             "index": 5,
-            "score": 100,
+            "score": 27,
             "text": "無額外限制",
             "validators": []
         }

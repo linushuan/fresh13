@@ -11,13 +11,13 @@
         },
         "1": {
             "index": 1,
-            "score": 0,
+            "score": 18,
             "text": "$n=1$",
             "validators": ["validator1.cpp"]
         },
         "2": {
             "index": 2,
-            "score": 100,
+            "score": 82,
             "text": "無額外限制",
             "validators": []
         }

@@ -11,25 +11,25 @@
         },
         "aeq": {
             "index": 1,
-            "score": 0,
+            "score": 9,
             "text": "$a_{ij}=1$",
             "validators": ["val-aeq.cpp"]
         },
         "n4log": {
             "index": 2,
-            "score": 0,
+            "score": 11,
             "text": "$N \\le 50$",
             "validators": ["val-n4log.cpp"]
         },
         "n4": {
             "index": 3,
-            "score": 0,
+            "score": 37,
             "text": "$N \\le 200$",
             "validators": ["val-n4.cpp"]
         },
         "full": {
             "index": 4,
-            "score": 100,
+            "score": 43,
             "text": "無額外限制",
             "validators": []
         }
