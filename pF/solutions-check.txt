@@ -1,10 +1,74 @@
 correct.cpp
 solution            compile[OK]
-checker             compile[FAIL]
-exit-code: 2
-stdout:
-make: Entering directory '/home/runner/work/fresh13/fresh13/pF/checker'
-make: Leaving directory '/home/runner/work/fresh13/fresh13/pF/checker'
-stderr:
-make: *** No targets specified and no makefile found.  Stop.
+checker             compile[WARN]
+0-01                sol[OK]    0.234     check[OK]        1  [Correct]               
+1-01                sol[OK]    0.264     check[OK]        1  [Correct]               
+1-02                sol[OK]    0.242     check[OK]        1  [Correct]               
+1-03                sol[OK]    0.282     check[OK]        1  [Correct]               
+1-04                sol[OK]    0.240     check[OK]        1  [Correct]               
+1-05                sol[OK]    0.241     check[OK]        1  [Correct]               
+1-06                sol[OK]    0.257     check[OK]        1  [Correct]               
+1-07                sol[OK]    0.249     check[OK]        1  [Correct]               
+1-08                sol[OK]    0.233     check[OK]        1  [Correct]               
+1-09                sol[OK]    0.230     check[OK]        1  [Correct]               
+1-10                sol[OK]    0.264     check[OK]        1  [Correct]               
+1-11                sol[OK]    0.266     check[OK]        1  [Correct]               
+1-12                sol[OK]    0.275     check[OK]        1  [Correct]               
+1-13                sol[OK]    0.252     check[OK]        1  [Correct]               
+1-14                sol[OK]    0.255     check[OK]        1  [Correct]               
+1-15                sol[OK]    0.344     check[OK]        1  [Correct]               
+1-16                sol[OK]    0.328     check[OK]        1  [Correct]               
+1-17                sol[OK]    0.255     check[OK]        1  [Correct]               
+1-18                sol[OK]    0.267     check[OK]        1  [Correct]               
+1-19                sol[OK]    0.246     check[OK]        1  [Correct]               
+1-20                sol[OK]    0.239     check[OK]        1  [Correct]               
+2-01                sol[OK]    0.242     check[OK]        1  [Correct]               
+2-02                sol[OK]    0.254     check[OK]        1  [Correct]               
+2-03                sol[OK]    0.235     check[OK]        1  [Correct]               
+2-04                sol[OK]    0.237     check[OK]        1  [Correct]               
+2-05                sol[OK]    0.235     check[OK]        1  [Correct]               
+2-06                sol[OK]    0.237     check[OK]        1  [Correct]               
+2-07                sol[OK]    0.246     check[OK]        1  [Correct]               
+2-08                sol[OK]    0.234     check[OK]        1  [Correct]               
+2-09                sol[OK]    0.231     check[OK]        1  [Correct]               
+2-10                sol[OK]    0.235     check[OK]        1  [Correct]               
+2-11                sol[OK]    0.244     check[OK]        1  [Correct]               
+2-12                sol[OK]    0.235     check[OK]        1  [Correct]               
+2-13                sol[OK]    0.233     check[OK]        1  [Correct]               
+2-14                sol[OK]    0.233     check[OK]        1  [Correct]               
+2-15                sol[OK]    0.233     check[OK]        1  [Correct]               
+2-16                sol[OK]    0.234     check[OK]        1  [Correct]               
+2-17                sol[OK]    0.234     check[OK]        1  [Correct]               
+2-18                sol[OK]    0.239     check[OK]        1  [Correct]               
+2-19                sol[OK]    0.248     check[OK]        1  [Correct]               
+2-20                sol[OK]    0.231     check[OK]        1  [Correct]               
+3-01                sol[OK]    0.246     check[OK]        1  [Correct]               
+3-02                sol[OK]    0.244     check[OK]        1  [Correct]               
+3-03                sol[OK]    0.272     check[OK]        1  [Correct]               
+3-04                sol[OK]    0.263     check[OK]        1  [Correct]               
+3-05                sol[OK]    0.279     check[OK]        1  [Correct]               
+3-06                sol[OK]    0.289     check[OK]        1  [Correct]               
+3-07                sol[OK]    0.278     check[OK]        1  [Correct]               
+3-08                sol[OK]    0.298     check[OK]        1  [Correct]               
+3-09                sol[OK]    0.281     check[OK]        1  [Correct]               
+3-10                sol[OK]    0.256     check[OK]        1  [Correct]               
+3-11                sol[OK]    0.269     check[OK]        1  [Correct]               
+3-12                sol[OK]    0.273     check[OK]        1  [Correct]               
+3-13                sol[OK]    0.261     check[OK]        1  [Correct]               
+3-14                sol[OK]    0.260     check[OK]        1  [Correct]               
+3-15                sol[OK]    0.263     check[OK]        1  [Correct]               
+3-16                sol[OK]    0.279     check[OK]        1  [Correct]               
+3-17                sol[OK]    0.310     check[OK]        1  [Correct]               
+3-18                sol[OK]    0.265     check[OK]        1  [Correct]               
+3-19                sol[OK]    0.278     check[OK]        1  [Correct]               
+3-20                sol[OK]    0.264     check[OK]        1  [Correct]               
+samples             [1/1 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+1                   [20/20 tests]  [Correct]             [0/0 pts]      [match with expected]             1-01
+2                   [20/20 tests]  [Correct]             [0/0 pts]      [match with expected]             2-01
+3                   [20/20 tests]  [Correct]             [100/100 pts]  [match with expected]             3-01
+
+Subtask summary
+100/100 pts
+
+Finished.
 
