@@ -4,7 +4,7 @@
 	"name": "Fresh13_Three_Days_Later",
 	"title": "三天之後",
 	"memory_limit": 512,
-	"time_limit": 1.0,
+	"time_limit": 2.0,
 	"type": "Batch",
 	"description": "",
 	"tps_web_url": "",
