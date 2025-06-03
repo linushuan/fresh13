@@ -10,7 +10,11 @@ on:
 
 jobs:
   generate:
-    runs-on: ubuntu-latest
+    # runs-on: ubuntu-latest
+    runs-on: 'self-hosted'
+    container: 
+      image: tobiichi3227/tps-github-runner
+      options: --user root
     timeout-minutes: 10
 
     steps:
@@ -48,8 +52,8 @@ jobs:
       - name: Commit files
         run: |
           git add report.md
-          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --global user.name "github-actions[bot]"
           git pull
           git diff-index --quiet HEAD -- || git commit -m "Generate report"
           git push
