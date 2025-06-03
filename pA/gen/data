@@ -103,6 +103,10 @@ generator2 kdrAnJRI
 generator2 MTZetm1B
 generator2 qda9tAU4
 generator2 CxJHdn59
+manual case12.in
+manual case13.in
+manual case14.in
+manual case15.in
 @subtask 5
 manual task1-1.in
 manual task1-2.in
@@ -148,6 +152,10 @@ generator3 dIhZH6Aa
 generator3 d0naptpc
 generator3 ws5YiAbU
 generator3 1iYIZQpg
+manual case12.in
+manual case13.in
+manual case14.in
+manual case15.in
 @subtask 6
 manual task1-1.in
 manual task1-2.in
@@ -204,3 +212,7 @@ manual case08.in
 manual case09.in
 manual case10.in
 manual case11.in
+manual case12.in
+manual case13.in
+manual case14.in
+manual case15.in
