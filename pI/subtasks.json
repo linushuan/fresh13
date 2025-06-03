@@ -12,7 +12,7 @@
         "aeq": {
             "index": 1,
             "score": 9,
-            "text": "$a_{ij}=1$",
+            "text": "$a_{ij}=1, i \\neq j$",
             "validators": ["val-aeq.cpp"]
         },
         "n4log": {
