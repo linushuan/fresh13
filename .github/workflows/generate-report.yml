@@ -20,6 +20,9 @@ jobs:
     steps:
       - uses: actions/checkout@v3
 
+      - name: Allow Git to access workspace
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+
       - name: Check Progress
         uses: TNFSH-Programming-Contest/tps-actions/.github/actions/check-progress@main
         with:
