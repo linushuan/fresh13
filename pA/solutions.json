@@ -6,10 +6,7 @@
 		"verdict": "correct"
 	},
 	"rnd1.cpp": {
-		"verdict": "incorrect",
-		"except": {
-			"samples": "correct"
-		}
+		"verdict": "incorrect"
 	},
 	"gpt.cpp": {
 		"verdict": "incorrect",

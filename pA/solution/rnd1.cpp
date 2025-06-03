@@ -45,7 +45,7 @@ signed main() {
 	for(auto &[c, d] : b) cin >> c >> d, mx = max(mx, abs(c)), my = max(my, abs(d));
 	bool ok = false;
 	mx++, my++;
-	int t = 1e6;
+	int t = 1e5;
 	while(t--) {
 		int x = rng()%(2*mx)-mx, y = rng()%(my*2)-my;
 		bool ok2 = true;
