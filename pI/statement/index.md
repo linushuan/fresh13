@@ -2,7 +2,7 @@
 
 \begin{figure}[h]
 \centering
-\includegraphics[width=5in]{stab.jpg}
+\includegraphics[width=5in]{stab-2.jpg}
 \caption{被stab的圖片}
 \end{figure}
 
