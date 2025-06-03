@@ -3,7 +3,7 @@
 @subtask samples
 manual sample-1.in
 manual sample-2.in
-@subrask 1
+@subtask 1
 genrec1 cjbBhWJi
 genrec1 ANxUtuSi
 genrec1 J5lVDPOe
@@ -24,7 +24,7 @@ genrec1 BQ3baCzx
 genrec1 TlzCtH7g
 genrec1 9pgba1oS
 genrec1 qn4FA4v4
-@subrask 2
+@subtask 2
 genrec2 hMmgu5cL
 genrec2 pxPUvAZI
 genrec2 FYDlrUxb
