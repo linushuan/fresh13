@@ -5,16 +5,14 @@
 \caption{得}
 \end{figure} 
 
-給定一個長度為 $N$ 的整數序列 $X = {x_1, x_2, \dots, x_N}$。我們定義對於每個正整數 $i$ ( $1 \le i \le N$ )
+給定一個長度為 $N$ 的整數序列 $x_1, x_2, \dots, x_N$。我們定義對於每個正整數 $i$ ( $1 \le i \le N$ )
 
 所有長度為 $i$ 的連續子區間
 
 這些子區間即
 
 $$
-\
-[x_1\,x_2\,\dots\,x_i],\[x_2,x_3,\dots,x_{i+1}],\dots,\[x_{N-i+1},x_{N-i+2},\dots,x_N].
-\
+[x_1,x_2,\dots,x_i],[x_2,x_3,\dots,x_{i+1}],\dots,[x_{N-i+1},x_{N-i+2},\dots,x_N].
 $$
 
 設 $a_i$ 為長度為 $i$ 的所有連續子區間Xor起來的值
@@ -22,9 +20,7 @@ $$
 就是
 
 $$
-\
-a_i = [x_1\,x_2\,\dots\,x_i]\oplus \[x_2,x_3,\dots,x_{i+1}] ... \oplus \[x_{N-i+1},x_{N-i+2},\dots,x_N]
-\
+a_i = [x_1,x_2,\dots,x_i] \oplus [x_2,x_3,\dots,x_{i+1}] ... \oplus [x_{N-i+1},x_{N-i+2},\dots,x_N]
 $$
 
 你現在要輸出 $a_1 \oplus a_2 \oplus ... \oplus a_N$
@@ -37,10 +33,8 @@ $$
 
 $$
 例如，
-\
-3 \oplus 5 \=\ 6
+3 \oplus 5 = 6
 \qquad\bigl(\text{二進位：} 011 \oplus 101 = 110\bigr).
-\
 $$
 
 ## 輸入
