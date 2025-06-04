@@ -15,6 +15,8 @@ gen-n3 g5H6i7J8
 gen-n3 K9l0M1n2
 gen-n3 o3P4q5R6
 gen-n3 S7t8U9v0
+manual manual-odd-03.in
+manual manual-odd-04.in
 
 @subtask n2
 gen-n2 B1c2D3e4
@@ -22,6 +24,8 @@ gen-n2 f5G6h7I8
 gen-n2 J9k0L1m2
 gen-n2 n3O4p5Q6
 gen-n2 R7s8T9u0
+manual manual-odd-01.in
+manual manual-odd-02.in
 
 @subtask full
 gen  Q1r2S3t4
