@@ -1,9 +1,10 @@
 # 很得的問題
-<!-- \begin{figure}[h]
+\begin{figure}[h]
 \centering
-\includegraphics[width=2in]{TODO.jpg}
-\caption{TODO: 圖片說明}
-\end{figure} -->
+\includegraphics[width=5in]{pE.jpg}
+\caption{得}
+\end{figure} 
+
 給定一個長度為 $N$ 的整數序列 $X = {x_1, x_2, \dots, x_N}$。我們定義對於每個正整數 $i$ ( $1 \le i \le N$ )
 
 所有長度為 $i$ 的連續子區間
