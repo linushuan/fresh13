@@ -4,32 +4,32 @@ solution            compile[OK]
 0-02                sol[OK]    0.008     check[OK]        1  [Correct]               
 1-01                sol[OK]    0.007     check[OK]        1  [Correct]               
 1-02                sol[OK]    0.007     check[OK]        1  [Correct]               
-1-03                sol[OK]    0.009     check[OK]        1  [Correct]               
-1-04                sol[OK]    0.007     check[OK]        1  [Correct]               
+1-03                sol[OK]    0.007     check[OK]        1  [Correct]               
+1-04                sol[OK]    0.009     check[OK]        1  [Correct]               
 1-05                sol[OK]    0.007     check[OK]        1  [Correct]               
-1-06                sol[OK]    0.007     check[OK]        1  [Correct]               
-1-07                sol[OK]    0.008     check[OK]        1  [Correct]               
-2-01                sol[OK]    0.011     check[OK]        1  [Correct]               
-2-02                sol[OK]    0.010     check[OK]        1  [Correct]               
-2-03                sol[OK]    0.010     check[OK]        1  [Correct]               
+1-06                sol[OK]    0.008     check[OK]        1  [Correct]               
+1-07                sol[OK]    0.007     check[OK]        1  [Correct]               
+2-01                sol[OK]    0.010     check[OK]        1  [Correct]               
+2-02                sol[OK]    0.011     check[OK]        1  [Correct]               
+2-03                sol[OK]    0.011     check[OK]        1  [Correct]               
 2-04                sol[OK]    0.011     check[OK]        1  [Correct]               
 2-05                sol[OK]    0.011     check[OK]        1  [Correct]               
 2-06                sol[OK]    0.009     check[OK]        1  [Correct]               
-2-07                sol[OK]    0.011     check[OK]        1  [Correct]               
-3-01                sol[OK]    0.061     check[OK]        1  [Correct]               
-3-02                sol[OK]    0.120     check[OK]        1  [Correct]               
-3-03                sol[OK]    0.080     check[OK]        1  [Correct]               
-3-04                sol[OK]    0.120     check[OK]        1  [Correct]               
-3-05                sol[OK]    0.026     check[OK]        1  [Correct]               
-3-06                sol[OK]    0.014     check[OK]        1  [Correct]               
-3-07                sol[OK]    0.011     check[OK]        1  [Correct]               
+2-07                sol[OK]    0.010     check[OK]        1  [Correct]               
+3-01                sol[OK]    0.065     check[OK]        1  [Correct]               
+3-02                sol[OK]    0.122     check[OK]        1  [Correct]               
+3-03                sol[OK]    0.082     check[OK]        1  [Correct]               
+3-04                sol[OK]    0.123     check[OK]        1  [Correct]               
+3-05                sol[OK]    0.027     check[OK]        1  [Correct]               
+3-06                sol[OK]    0.015     check[OK]        1  [Correct]               
+3-07                sol[OK]    0.012     check[OK]        1  [Correct]               
 samples             [2/2 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
-n3                  [7/7 tests]    [Correct]             [13/13 pts]    [match with expected]             1-01
-n2                  [7/7 tests]    [Correct]             [23/23 pts]    [match with expected]             2-01
+n3                  [7/7 tests]    [Correct]             [15/15 pts]    [match with expected]             1-01
+n2                  [7/7 tests]    [Correct]             [16/16 pts]    [match with expected]             2-01
 full                [7/7 tests]    [Correct]             [64/64 pts]    [match with expected]             3-01
 
 Subtask summary
-100/100 pts
+95/95 pts
 
 Finished.
 
