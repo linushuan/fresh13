@@ -22,13 +22,13 @@
             "validators": ["val-n3.cpp"]
         },
         "n2": {
-            "index": 2,
+            "index": 3,
             "score": 16,
             "text": "$n \\le 5000$",
             "validators": ["val-n2.cpp"]
         },
         "full": {
-            "index": 3,
+            "index": 4,
             "score": 64,
             "text": "無額外限制",
             "validators": []
