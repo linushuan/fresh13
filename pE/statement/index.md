@@ -64,6 +64,13 @@ $1 \le x_i \le 2^{30}$
 
 範例1解釋:
 
+長度為 1 的所有區間: $[5] \oplus [3] \oplus [1] = 7$ 
+
+長度為 2 的所有區間: $[5 \oplus 3] \oplus [3 \oplus 1] = 4$ 
+
+長度為 3 的所有區間: $[5 \oplus 3 \oplus 1] = 7$ 
+
+答案為 $7 \oplus 4 \oplus 7 = 4$
 
 ## 範例輸入 2
 \testfile{0-02.in}
