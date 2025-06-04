@@ -2,14 +2,19 @@
 manual sample-01.in
 manual sample-02.in
 
+@subtask neq2
+gen-neq2 X2y3Z4a5
+gen-neq2 b6C7d8E9
+gen-neq2 F0g1H2i3
+gen-neq2 j4K5l6M7
+gen-neq2 N8o9P0q1
+
 @subtask n3
 gen-n3 C1d2E3f4
 gen-n3 g5H6i7J8
 gen-n3 K9l0M1n2
 gen-n3 o3P4q5R6
 gen-n3 S7t8U9v0
-manual manual-01.in
-manual manual-04.in
 
 @subtask n2
 gen-n2 B1c2D3e4
@@ -17,8 +22,6 @@ gen-n2 f5G6h7I8
 gen-n2 J9k0L1m2
 gen-n2 n3O4p5Q6
 gen-n2 R7s8T9u0
-manual manual-02.in
-manual manual-05.in
 
 @subtask full
 gen  Q1r2S3t4
@@ -26,6 +29,4 @@ gen  U5v6W7x8
 gen  Y9z0A1b2
 gen  C3d4E5f6
 gen  g7H8i9J0
-manual manual-03.in
-manual manual-06.in
 
