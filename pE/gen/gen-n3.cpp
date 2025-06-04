@@ -9,7 +9,7 @@ int main(int argc, char* argv[])
     int n = rnd.next(1,100);
     cout << n << '\n';
     for (int i = 1; i <= n; i++) {
-        int x = rnd.next(-MAX_X, MAX_X);
+        int x = rnd.next(1, MAX_X);
         cout << x;
         if (i < n) 
             cout << ' ';
