@@ -28,7 +28,19 @@ $$
 
 你現在要輸出 $a_1 \oplus a_2 \oplus ... \oplus a_N$
 
-$\oplus$ 是 bitwise Xor 的意思
+什麼是 Xor
+
+對於非負整數 $A$ 和 $B$，其 XOR（記作 $A \oplus B$）定義如下：  
+
+在 $A \oplus B$ 的二進位表示中，對應 $2^k$（ $k \ge 0$ ）這一位的數位為 $1$ 當且僅當 $A$ 和 $B$ 在相同位元位置上恰好有一個為 $1$，否則該位數為 $0$。  
+
+$$
+例如，
+\
+3 \oplus 5 \=\ 6
+\qquad\bigl(\text{二進位：} 011 \oplus 101 = 110\bigr).
+\
+$$
 
 ## 輸入
 $N$\
