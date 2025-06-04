@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 #include "testlib.h"
 using namespace std;
-static const int MAX_X = 1000000000;
+static const int MAX_X = (1LL<<30);
 
 int main(int argc, char* argv[]) 
 {
