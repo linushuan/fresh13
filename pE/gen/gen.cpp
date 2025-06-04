@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 #include "testlib.h"
 using namespace std;
-static const int MAX_X = 1000000000;
+static const int MAX_X = (1LL<<30);
 
 int main(int argc, char* argv[]) 
 {
@@ -9,7 +9,7 @@ int main(int argc, char* argv[])
     int n = rnd.next(1,200000);
     cout << n << '\n';
     for (int i = 1; i <= n; i++) {
-        int x = rnd.next(-MAX_X, MAX_X);
+        int x = rnd.next(1, MAX_X);
         cout << x;
         if (i < n) 
             cout << ' ';
