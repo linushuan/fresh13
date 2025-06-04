@@ -51,7 +51,7 @@ $a_1 \oplus a_2 \oplus a_3 ... \oplus a_N$
 
 ## 輸入限制
 $1 \le n \le 2\times10^5$\
-$2^{32} \le x_i \le 2^{32}$
+$1 \le x_i \le 2^{32}$
 
 ## 子任務
 \subtasks
