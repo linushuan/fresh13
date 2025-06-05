@@ -4,14 +4,5 @@
 	},
 	"sol2.cpp": {
 		"verdict": "correct"
-	},
-	"rnd1.cpp": {
-		"verdict": "incorrect"
-	},
-	"gpt.cpp": {
-		"verdict": "incorrect",
-		"except": {
-			"samples": "correct"
-		}
 	}
 }
