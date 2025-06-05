@@ -58,9 +58,11 @@ manual tri-include2.in
 manual tri-include3.in
 manual tri-no.in
 manual tri-no2.in
+manual tri-no3.in
 @subtask 4
 manual tri-no.in
 manual tri-no2.in
+manual tri-no3.in
 manual rec1-1.in
 manual rec1-2.in
 manual rec1-3.in
@@ -107,6 +109,7 @@ manual case15.in
 @subtask 5
 manual tri-no.in
 manual tri-no2.in
+manual tri-no3.in
 manual rec1-1.in
 manual rec1-2.in
 manual rec1-3.in
@@ -154,6 +157,7 @@ manual case15.in
 @subtask 6
 manual tri-no.in
 manual tri-no2.in
+manual tri-no3.in
 manual rec1-1.in
 manual rec1-2.in
 manual rec1-3.in
