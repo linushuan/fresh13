@@ -45,7 +45,7 @@ $x_1,x_2,...,x_Q$
 
 - $1 \le x_i \le 10^9$
   
-- $\vert W_i \vert \le 10^9$
+- $\vert w_i \vert \le 10^9$
   
 - $1 \le K \le N$
 
