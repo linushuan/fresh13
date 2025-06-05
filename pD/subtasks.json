@@ -12,13 +12,13 @@
         "qeq1": {
             "index": 1,
             "score": 7,
-            "text": "$q = 1$",
+            "text": "$Q = 1$",
             "validators": ["val-qeq1.cpp"]
         },
         "keq1": {
             "index": 2,
             "score": 26,
-            "text": "$k = 1$",
+            "text": "$K = 1$",
             "validators": ["val-keq1.cpp"]
         },
         "lr103": {
