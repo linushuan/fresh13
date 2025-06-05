@@ -38,7 +38,7 @@ Blame 特別得煩惱......。
  - $1 \le K \le N$
  - $1 \le Q \le 10^6$
  - $\vert S \vert = N$
- - $S_i \in \{a-z\}$
+ - $S_i \in \{a \sim z\}$
  - $1 \le l \le r \le N$
 
 ## 子任務
