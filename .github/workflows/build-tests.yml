@@ -31,3 +31,4 @@ jobs:
       output: ${{ github.event.inputs.output }}
       solutions: ${{ github.event.inputs.solutions }}
       timeout-minutes: 30
+      runs-on: 'self-hosted'
