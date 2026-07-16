@@ -1,6 +1,7 @@
 {
     "global_validators": [
-	{"validator4.cpp", "convex.cpp"}
+	"validator4.cpp",
+	"convex.cpp"
     ],
     "subtasks": {
         "samples": {
